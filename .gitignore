@@ -1,0 +1,22 @@
+# Android and Gradle build outputs
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+build/
+local.properties
+
+# IDE and signing files
+.idea/
+*.iml
+*.jks
+*.keystore
+
+# Downloaded models and generated packages
+*.gguf
+*.gguf.part
+*.apk
+*.aab
+
+# Interrupted dictionary imports
+*.sqlite.*.building
