@@ -1,3 +1,24 @@
 <resources>
     <string name="app_name">Ask Quill</string>
+    <string name="add_favourite">Save %1$s</string>
+    <string name="remove_favourite">Remove %1$s from saved words</string>
+    <string name="saved_words">Saved words</string>
+    <string name="saved_words_empty">Tap the star on a dictionary entry to save it here.</string>
+    <string name="review_flashcards">Review flashcards</string>
+    <string name="flashcard_review">Flashcard review</string>
+    <string name="review_remaining">%1$d of %2$d left</string>
+    <string name="reveal_meaning">Reveal meaning</string>
+    <string name="loading_flashcard_meaning">Opening the dictionary entry…</string>
+    <string name="flashcard_meaning_unavailable">The meaning for this word is unavailable.</string>
+    <string name="skip_flashcard">Skip word</string>
+    <string name="flashcard_again">Again</string>
+    <string name="flashcard_got_it">Got it</string>
+    <string name="review_complete">Review complete</string>
+    <string name="review_again">Review again</string>
+    <string name="recent_searches">Recent searches</string>
+    <string name="clear_lookup_history">Clear history</string>
+    <string name="pronounce_word">Pronounce %1$s</string>
+    <string name="pronunciation_preparing">Preparing pronunciation…</string>
+    <string name="pronunciation_no_voice">Install an offline English voice in Android’s text-to-speech settings to hear pronunciation.</string>
+    <string name="pronunciation_failed">Couldn’t play this pronunciation. Try again.</string>
 </resources>

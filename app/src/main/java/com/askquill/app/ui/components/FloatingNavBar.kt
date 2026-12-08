@@ -23,6 +23,7 @@ import androidx.compose.material.icons.rounded.AutoFixHigh
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Settings
+import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -47,6 +48,7 @@ enum class QuillTab(val label: String, val icon: ImageVector) {
     Home("Home", Icons.Rounded.Home),
     Dictionary("Dictionary", Icons.Rounded.MenuBook),
     AskAi("Ask AI", Icons.Rounded.AutoFixHigh),
+    Saved("Saved", Icons.Rounded.Star),
     Settings("Settings", Icons.Rounded.Settings)
 }
 
@@ -59,7 +61,7 @@ fun FloatingNavBar(
     Surface(
         modifier = modifier
             .navigationBarsPadding()
-            .padding(horizontal = 20.dp, vertical = 14.dp)
+            .padding(horizontal = 16.dp, vertical = 14.dp)
             .fillMaxWidth(),
         shape = RoundedCornerShape(34.dp),
         color = QuillNavDark,
@@ -95,7 +97,7 @@ fun FloatingNavBar(
 
                 Column(
                     modifier = Modifier
-                        .weight(1f)
+                        .weight(if (tab == QuillTab.Dictionary) 1.25f else 1f)
                         .heightIn(min = 54.dp)
                         .clip(CircleShape)
                         .background(pillColor)

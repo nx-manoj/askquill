@@ -1,0 +1,500 @@
+{"id": 1, "group": "original", "word": "bank", "input": "The bank approved my mortgage.", "gold": "a financial institution that accepts deposits and channels the money into lending activities", "route": "a financial institution that accepts deposits and channels the money into lending activities"}
+{"id": 2, "group": "original", "word": "bank", "input": "We sat on the muddy bank of the river.", "gold": "sloping land (especially the slope beside a body of water)", "route": "sloping land (especially the slope beside a body of water)"}
+{"id": 3, "group": "ambiguous", "word": "bank", "input": "I noticed the bank.", "gold": "", "route": "abstain"}
+{"id": 4, "group": "ambiguous", "word": "bank", "input": "They mentioned the bank.", "gold": "", "route": "abstain"}
+{"id": 5, "group": "absent", "word": "bank", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 6, "group": "absent", "word": "bank", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 7, "group": "original", "word": "bat", "input": "A bat flew out of the cave at dusk.", "gold": "nocturnal mouselike mammal with forelimbs modified to form membranous wings and anatomical adaptations for echolocation by which they navigate", "route": "nocturnal mouselike mammal with forelimbs modified to form membranous wings and anatomical adaptations for echolocation by which they navigate"}
+{"id": 8, "group": "original", "word": "bat", "input": "She swung the baseball bat at the ball.", "gold": "a club used for hitting a ball in various games", "route": "(baseball) a turn trying to get a hit"}
+{"id": 9, "group": "ambiguous", "word": "bat", "input": "I noticed the bat.", "gold": "", "route": "abstain"}
+{"id": 10, "group": "ambiguous", "word": "bat", "input": "They mentioned the bat.", "gold": "", "route": "abstain"}
+{"id": 11, "group": "absent", "word": "bat", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 12, "group": "absent", "word": "bat", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 13, "group": "original", "word": "bark", "input": "The old oak had rough bark.", "gold": "tough protective covering of the woody stems and roots of trees and other woody plants", "route": "tough protective covering of the woody stems and roots of trees and other woody plants"}
+{"id": 14, "group": "original", "word": "bark", "input": "The dog's bark woke the baby.", "gold": "the sound made by a dog", "route": "abstain"}
+{"id": 15, "group": "ambiguous", "word": "bark", "input": "I noticed the bark.", "gold": "", "route": "abstain"}
+{"id": 16, "group": "ambiguous", "word": "bark", "input": "They mentioned the bark.", "gold": "", "route": "abstain"}
+{"id": 17, "group": "absent", "word": "bark", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 18, "group": "absent", "word": "bark", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 19, "group": "original", "word": "seal", "input": "A seal swam under the ice.", "gold": "any of numerous marine mammals that come on shore to breed; chiefly of cold regions", "route": "any of numerous marine mammals that come on shore to breed; chiefly of cold regions"}
+{"id": 20, "group": "original", "word": "seal", "input": "The rubber seal prevents water from leaking.", "gold": "fastener that provides a tight and perfect closure", "route": "abstain"}
+{"id": 21, "group": "ambiguous", "word": "seal", "input": "I noticed the seal.", "gold": "", "route": "abstain"}
+{"id": 22, "group": "ambiguous", "word": "seal", "input": "They mentioned the seal.", "gold": "", "route": "abstain"}
+{"id": 23, "group": "absent", "word": "seal", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 24, "group": "absent", "word": "seal", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 25, "group": "original", "word": "spring", "input": "Flowers bloom in spring after winter.", "gold": "the season of growth", "route": "the season of growth"}
+{"id": 26, "group": "original", "word": "spring", "input": "The mattress has a broken metal spring.", "gold": "a metal elastic device that returns to its shape or position when pushed or pulled or pressed", "route": "a metal elastic device that returns to its shape or position when pushed or pulled or pressed"}
+{"id": 27, "group": "ambiguous", "word": "spring", "input": "I noticed the spring.", "gold": "", "route": "abstain"}
+{"id": 28, "group": "ambiguous", "word": "spring", "input": "They mentioned the spring.", "gold": "", "route": "abstain"}
+{"id": 29, "group": "absent", "word": "spring", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 30, "group": "absent", "word": "spring", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 31, "group": "original", "word": "crane", "input": "The crane lifted a steel beam.", "gold": "lifts and moves heavy objects; lifting tackle is suspended from a pivoted boom that rotates around a vertical axis", "route": "lifts and moves heavy objects; lifting tackle is suspended from a pivoted boom that rotates around a vertical axis"}
+{"id": 32, "group": "original", "word": "crane", "input": "A crane spread its wings in the marsh.", "gold": "large long-necked wading bird of marshes and plains in many parts of the world", "route": "large long-necked wading bird of marshes and plains in many parts of the world"}
+{"id": 33, "group": "ambiguous", "word": "crane", "input": "I noticed the crane.", "gold": "", "route": "abstain"}
+{"id": 34, "group": "ambiguous", "word": "crane", "input": "They mentioned the crane.", "gold": "", "route": "abstain"}
+{"id": 35, "group": "absent", "word": "crane", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 36, "group": "absent", "word": "crane", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 37, "group": "original", "word": "mouse", "input": "A mouse ate the cheese in the pantry.", "gold": "any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated bodies with slender usually hairless tails", "route": "any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated bodies with slender usually hairless tails"}
+{"id": 38, "group": "original", "word": "mouse", "input": "Click the mouse to open the file.", "gold": "a hand-operated electronic device that controls the coordinates of a cursor on your computer screen as you move it around on a pad; on the bottom of the device is a ball that rolls on the surface of the pad", "route": "a hand-operated electronic device that controls the coordinates of a cursor on your computer screen as you move it around on a pad; on the bottom of the device is a ball that rolls on the surface of the pad"}
+{"id": 39, "group": "ambiguous", "word": "mouse", "input": "I noticed the mouse.", "gold": "", "route": "abstain"}
+{"id": 40, "group": "ambiguous", "word": "mouse", "input": "They mentioned the mouse.", "gold": "", "route": "abstain"}
+{"id": 41, "group": "absent", "word": "mouse", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 42, "group": "absent", "word": "mouse", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 43, "group": "original", "word": "light", "input": "Switch off the bedroom light.", "gold": "any device serving as a source of illumination", "route": "any device serving as a source of illumination"}
+{"id": 44, "group": "original", "word": "light", "input": "The driver stopped at the red light.", "gold": "a visual warning signal", "route": "a visual warning signal"}
+{"id": 45, "group": "ambiguous", "word": "light", "input": "I noticed the light.", "gold": "", "route": "abstain"}
+{"id": 46, "group": "ambiguous", "word": "light", "input": "They mentioned the light.", "gold": "", "route": "abstain"}
+{"id": 47, "group": "absent", "word": "light", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 48, "group": "absent", "word": "light", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 49, "group": "original", "word": "ring", "input": "She wore a diamond ring on her finger.", "gold": "jewelry consisting of a circlet of precious metal (often set with jewels) worn on the finger", "route": "jewelry consisting of a circlet of precious metal (often set with jewels) worn on the finger"}
+{"id": 50, "group": "original", "word": "ring", "input": "The boxers entered the ring.", "gold": "a platform usually marked off by ropes in which contestants box or wrestle", "route": "a platform usually marked off by ropes in which contestants box or wrestle"}
+{"id": 51, "group": "ambiguous", "word": "ring", "input": "I noticed the ring.", "gold": "", "route": "abstain"}
+{"id": 52, "group": "ambiguous", "word": "ring", "input": "They mentioned the ring.", "gold": "", "route": "abstain"}
+{"id": 53, "group": "absent", "word": "ring", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 54, "group": "absent", "word": "ring", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 55, "group": "original", "word": "match", "input": "He struck a match to light a candle.", "gold": "lighter consisting of a thin piece of wood or cardboard tipped with combustible chemical; ignites with friction", "route": "lighter consisting of a thin piece of wood or cardboard tipped with combustible chemical; ignites with friction"}
+{"id": 56, "group": "original", "word": "match", "input": "We won the tennis match.", "gold": "a formal contest in which two or more persons or teams compete", "route": "abstain"}
+{"id": 57, "group": "ambiguous", "word": "match", "input": "I noticed the match.", "gold": "", "route": "abstain"}
+{"id": 58, "group": "ambiguous", "word": "match", "input": "They mentioned the match.", "gold": "", "route": "abstain"}
+{"id": 59, "group": "absent", "word": "match", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 60, "group": "absent", "word": "match", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 61, "group": "original", "word": "rock", "input": "I threw a small rock into the pond.", "gold": "a lump or mass of hard consolidated mineral matter", "route": "abstain"}
+{"id": 62, "group": "original", "word": "rock", "input": "The band plays loud rock music.", "gold": "a genre of popular music originating in the 1950s; a blend of black rhythm-and-blues with white country-and-western", "route": "a genre of popular music originating in the 1950s; a blend of black rhythm-and-blues with white country-and-western"}
+{"id": 63, "group": "ambiguous", "word": "rock", "input": "I noticed the rock.", "gold": "", "route": "abstain"}
+{"id": 64, "group": "ambiguous", "word": "rock", "input": "They mentioned the rock.", "gold": "", "route": "abstain"}
+{"id": 65, "group": "absent", "word": "rock", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 66, "group": "absent", "word": "rock", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 67, "group": "original", "word": "watch", "input": "My wrist watch says noon.", "gold": "a small portable timepiece", "route": "a small portable timepiece"}
+{"id": 68, "group": "original", "word": "watch", "input": "The sailor began his four-hour watch at midnight.", "gold": "a period of time (4 or 2 hours) during which some of a ship's crew are on duty", "route": "a period of time (4 or 2 hours) during which some of a ship's crew are on duty"}
+{"id": 69, "group": "ambiguous", "word": "watch", "input": "I noticed the watch.", "gold": "", "route": "abstain"}
+{"id": 70, "group": "ambiguous", "word": "watch", "input": "They mentioned the watch.", "gold": "", "route": "abstain"}
+{"id": 71, "group": "absent", "word": "watch", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 72, "group": "absent", "word": "watch", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 73, "group": "original", "word": "plane", "input": "The plane landed at the airport.", "gold": "an aircraft that has a fixed wing and is powered by propellers or jets", "route": "an aircraft that has a fixed wing and is powered by propellers or jets"}
+{"id": 74, "group": "original", "word": "plane", "input": "The carpenter pushed a hand plane across the wood.", "gold": "a carpenter's hand tool with an adjustable blade for smoothing or shaping wood", "route": "a carpenter's hand tool with an adjustable blade for smoothing or shaping wood"}
+{"id": 75, "group": "ambiguous", "word": "plane", "input": "I noticed the plane.", "gold": "", "route": "abstain"}
+{"id": 76, "group": "ambiguous", "word": "plane", "input": "They mentioned the plane.", "gold": "", "route": "abstain"}
+{"id": 77, "group": "absent", "word": "plane", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 78, "group": "absent", "word": "plane", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 79, "group": "original", "word": "key", "input": "This key unlocks the front door.", "gold": "metal device shaped in such a way that when it is inserted into the appropriate lock the lock's mechanism can be rotated", "route": "metal device shaped in such a way that when it is inserted into the appropriate lock the lock's mechanism can be rotated"}
+{"id": 80, "group": "original", "word": "key", "input": "Press the space key on the keyboard.", "gold": "a lever (as in a keyboard) that actuates a mechanism when depressed", "route": "a lever (as in a keyboard) that actuates a mechanism when depressed"}
+{"id": 81, "group": "ambiguous", "word": "key", "input": "I noticed the key.", "gold": "", "route": "abstain"}
+{"id": 82, "group": "ambiguous", "word": "key", "input": "They mentioned the key.", "gold": "", "route": "abstain"}
+{"id": 83, "group": "absent", "word": "key", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 84, "group": "absent", "word": "key", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 85, "group": "original", "word": "wave", "input": "A huge wave crashed on the beach.", "gold": "one of a series of ridges that moves across the surface of a liquid (especially across a large body of water)", "route": "one of a series of ridges that moves across the surface of a liquid (especially across a large body of water)"}
+{"id": 86, "group": "original", "word": "wave", "input": "She greeted us with a friendly wave.", "gold": "the act of signaling by a movement of the hand", "route": "the act of signaling by a movement of the hand"}
+{"id": 87, "group": "ambiguous", "word": "wave", "input": "I noticed the wave.", "gold": "", "route": "abstain"}
+{"id": 88, "group": "ambiguous", "word": "wave", "input": "They mentioned the wave.", "gold": "", "route": "abstain"}
+{"id": 89, "group": "absent", "word": "wave", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 90, "group": "absent", "word": "wave", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 91, "group": "original", "word": "file", "input": "Save the computer file to disk.", "gold": "a set of related records (either written or electronic) kept together", "route": "a set of related records (either written or electronic) kept together"}
+{"id": 92, "group": "original", "word": "file", "input": "He used a steel file to smooth the edge.", "gold": "a steel hand tool with small sharp teeth on some or all of its surfaces; used for smoothing wood or metal", "route": "a steel hand tool with small sharp teeth on some or all of its surfaces; used for smoothing wood or metal"}
+{"id": 93, "group": "ambiguous", "word": "file", "input": "I noticed the file.", "gold": "", "route": "abstain"}
+{"id": 94, "group": "ambiguous", "word": "file", "input": "They mentioned the file.", "gold": "", "route": "abstain"}
+{"id": 95, "group": "absent", "word": "file", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 96, "group": "absent", "word": "file", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 97, "group": "original", "word": "fan", "input": "The ceiling fan cooled the room.", "gold": "a device for creating a current of air by movement of a surface or surfaces", "route": "a device for creating a current of air by movement of a surface or surfaces"}
+{"id": 98, "group": "original", "word": "fan", "input": "She is a devoted fan of the singer.", "gold": "an enthusiastic devotee of sports", "route": "abstain"}
+{"id": 99, "group": "ambiguous", "word": "fan", "input": "I noticed the fan.", "gold": "", "route": "abstain"}
+{"id": 100, "group": "ambiguous", "word": "fan", "input": "They mentioned the fan.", "gold": "", "route": "abstain"}
+{"id": 101, "group": "absent", "word": "fan", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 102, "group": "absent", "word": "fan", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 103, "group": "original", "word": "trunk", "input": "The tree trunk was covered in moss.", "gold": "the main stem of a tree; usually covered with bark; the bole is usually the part that is commercially useful for lumber", "route": "the main stem of a tree; usually covered with bark; the bole is usually the part that is commercially useful for lumber"}
+{"id": 104, "group": "original", "word": "trunk", "input": "The elephant lifted water with its trunk.", "gold": "a long flexible snout as of an elephant", "route": "a long flexible snout as of an elephant"}
+{"id": 105, "group": "ambiguous", "word": "trunk", "input": "I noticed the trunk.", "gold": "", "route": "abstain"}
+{"id": 106, "group": "ambiguous", "word": "trunk", "input": "They mentioned the trunk.", "gold": "", "route": "abstain"}
+{"id": 107, "group": "absent", "word": "trunk", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 108, "group": "absent", "word": "trunk", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 109, "group": "original", "word": "jam", "input": "I spread strawberry jam on toast.", "gold": "preserve of crushed fruit", "route": "preserve of crushed fruit"}
+{"id": 110, "group": "original", "word": "jam", "input": "Losing my passport put me in a jam.", "gold": "informal terms for a difficult situation", "route": "abstain"}
+{"id": 111, "group": "ambiguous", "word": "jam", "input": "I noticed the jam.", "gold": "", "route": "abstain"}
+{"id": 112, "group": "ambiguous", "word": "jam", "input": "They mentioned the jam.", "gold": "", "route": "abstain"}
+{"id": 113, "group": "absent", "word": "jam", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 114, "group": "absent", "word": "jam", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 115, "group": "original", "word": "scale", "input": "Play a major scale on the piano.", "gold": "(music) a series of notes differing in pitch according to a specific scheme (usually within an octave)", "route": "(music) a series of notes differing in pitch according to a specific scheme (usually within an octave)"}
+{"id": 116, "group": "original", "word": "scale", "input": "The scale showed my weight in pounds.", "gold": "a measuring instrument for weighing; shows amount of mass", "route": "a measuring instrument for weighing; shows amount of mass"}
+{"id": 117, "group": "ambiguous", "word": "scale", "input": "I noticed the scale.", "gold": "", "route": "abstain"}
+{"id": 118, "group": "ambiguous", "word": "scale", "input": "They mentioned the scale.", "gold": "", "route": "abstain"}
+{"id": 119, "group": "absent", "word": "scale", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 120, "group": "absent", "word": "scale", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 121, "group": "original", "word": "club", "input": "I joined the local chess club.", "gold": "a formal association of people with similar interests", "route": "a formal association of people with similar interests"}
+{"id": 122, "group": "original", "word": "club", "input": "The golfer chose a club for the next shot.", "gold": "golf equipment used by a golfer to hit a golf ball", "route": "golf equipment used by a golfer to hit a golf ball"}
+{"id": 123, "group": "ambiguous", "word": "club", "input": "I noticed the club.", "gold": "", "route": "abstain"}
+{"id": 124, "group": "ambiguous", "word": "club", "input": "They mentioned the club.", "gold": "", "route": "abstain"}
+{"id": 125, "group": "absent", "word": "club", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 126, "group": "absent", "word": "club", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 127, "group": "original", "word": "nail", "input": "She painted the nail on her thumb.", "gold": "horny plate covering and protecting part of the dorsal surface of the digits", "route": "abstain"}
+{"id": 128, "group": "original", "word": "nail", "input": "Hammer a nail into the wall.", "gold": "a thin pointed piece of metal that is hammered into materials as a fastener", "route": "a thin pointed piece of metal that is hammered into materials as a fastener"}
+{"id": 129, "group": "ambiguous", "word": "nail", "input": "I noticed the nail.", "gold": "", "route": "abstain"}
+{"id": 130, "group": "ambiguous", "word": "nail", "input": "They mentioned the nail.", "gold": "", "route": "abstain"}
+{"id": 131, "group": "absent", "word": "nail", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 132, "group": "absent", "word": "nail", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 133, "group": "original", "word": "date", "input": "Write today's date on the form.", "gold": "the specified day of the month", "route": "the specified day of the month"}
+{"id": 134, "group": "original", "word": "date", "input": "I removed the pit from a sweet date.", "gold": "sweet edible fruit of the date palm with a single long woody seed", "route": "sweet edible fruit of the date palm with a single long woody seed"}
+{"id": 135, "group": "ambiguous", "word": "date", "input": "I noticed the date.", "gold": "", "route": "abstain"}
+{"id": 136, "group": "ambiguous", "word": "date", "input": "They mentioned the date.", "gold": "", "route": "abstain"}
+{"id": 137, "group": "absent", "word": "date", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 138, "group": "absent", "word": "date", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 139, "group": "original", "word": "letter", "input": "He mailed a letter to his aunt.", "gold": "a written message addressed to a person or organization", "route": "a written message addressed to a person or organization"}
+{"id": 140, "group": "original", "word": "letter", "input": "Z is the last letter in the alphabet.", "gold": "the conventional characters of the alphabet used to represent speech", "route": "the conventional characters of the alphabet used to represent speech"}
+{"id": 141, "group": "ambiguous", "word": "letter", "input": "I noticed the letter.", "gold": "", "route": "abstain"}
+{"id": 142, "group": "ambiguous", "word": "letter", "input": "They mentioned the letter.", "gold": "", "route": "abstain"}
+{"id": 143, "group": "absent", "word": "letter", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 144, "group": "absent", "word": "letter", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 145, "group": "original", "word": "glass", "input": "The window is made of glass.", "gold": "a brittle transparent solid with irregular atomic structure", "route": "a brittle transparent solid with irregular atomic structure"}
+{"id": 146, "group": "original", "word": "glass", "input": "Fill the empty glass with water.", "gold": "a container for holding liquids while drinking", "route": "a container for holding liquids while drinking"}
+{"id": 147, "group": "ambiguous", "word": "glass", "input": "I noticed the glass.", "gold": "", "route": "abstain"}
+{"id": 148, "group": "ambiguous", "word": "glass", "input": "They mentioned the glass.", "gold": "", "route": "abstain"}
+{"id": 149, "group": "absent", "word": "glass", "input": "We arrived yesterday.", "gold": "", "route": "absent"}
+{"id": 150, "group": "absent", "word": "glass", "input": "Can you explain this sentence?", "gold": "", "route": "absent"}
+{"id": 151, "group": "compare", "word": "affect", "input": "effect", "gold": "", "route": "compare"}
+{"id": 152, "group": "compare", "word": "accept", "input": "except", "gold": "", "route": "compare"}
+{"id": 153, "group": "compare", "word": "advice", "input": "advise", "gold": "", "route": "compare"}
+{"id": 154, "group": "compare", "word": "lose", "input": "loose", "gold": "", "route": "compare"}
+{"id": 155, "group": "compare", "word": "principal", "input": "principle", "gold": "", "route": "compare"}
+{"id": 156, "group": "compare", "word": "complement", "input": "compliment", "gold": "", "route": "compare"}
+{"id": 157, "group": "compare", "word": "desert", "input": "dessert", "gold": "", "route": "compare"}
+{"id": 158, "group": "compare", "word": "borrow", "input": "lend", "gold": "", "route": "compare"}
+{"id": 159, "group": "compare", "word": "bring", "input": "take", "gold": "", "route": "compare"}
+{"id": 160, "group": "compare", "word": "imply", "input": "infer", "gold": "", "route": "compare"}
+{"id": 161, "group": "compare", "word": "historic", "input": "historical", "gold": "", "route": "compare"}
+{"id": 162, "group": "compare", "word": "farther", "input": "further", "gold": "", "route": "compare"}
+{"id": 163, "group": "compare", "word": "fewer", "input": "less", "gold": "", "route": "compare"}
+{"id": 164, "group": "compare", "word": "quiet", "input": "quite", "gold": "", "route": "compare"}
+{"id": 165, "group": "compare", "word": "rise", "input": "grow", "gold": "", "route": "compare"}
+{"id": 166, "group": "compare", "word": "price", "input": "cost", "gold": "", "route": "compare"}
+{"id": 167, "group": "compare", "word": "stationary", "input": "stationery", "gold": "", "route": "compare"}
+{"id": 168, "group": "compare", "word": "moral", "input": "morale", "gold": "", "route": "compare"}
+{"id": 169, "group": "compare", "word": "personal", "input": "personnel", "gold": "", "route": "compare"}
+{"id": 170, "group": "compare", "word": "economic", "input": "economical", "gold": "", "route": "compare"}
+{"id": 171, "group": "compare", "word": "empathy", "input": "sympathy", "gold": "", "route": "compare"}
+{"id": 172, "group": "compare", "word": "look", "input": "see", "gold": "", "route": "compare"}
+{"id": 173, "group": "compare", "word": "hear", "input": "listen", "gold": "", "route": "compare"}
+{"id": 174, "group": "compare", "word": "speak", "input": "talk", "gold": "", "route": "compare"}
+{"id": 175, "group": "compare", "word": "say", "input": "tell", "gold": "", "route": "compare"}
+{"id": 176, "group": "compare", "word": "job", "input": "work", "gold": "", "route": "compare"}
+{"id": 177, "group": "compare", "word": "house", "input": "home", "gold": "", "route": "compare"}
+{"id": 178, "group": "compare", "word": "big", "input": "large", "gold": "", "route": "compare"}
+{"id": 179, "group": "compare", "word": "small", "input": "tiny", "gold": "", "route": "compare"}
+{"id": 180, "group": "compare", "word": "quick", "input": "fast", "gold": "", "route": "compare"}
+{"id": 181, "group": "compare", "word": "angry", "input": "furious", "gold": "", "route": "compare"}
+{"id": 182, "group": "compare", "word": "happy", "input": "joyful", "gold": "", "route": "compare"}
+{"id": 183, "group": "compare", "word": "clever", "input": "wise", "gold": "", "route": "compare"}
+{"id": 184, "group": "compare", "word": "cheap", "input": "inexpensive", "gold": "", "route": "compare"}
+{"id": 185, "group": "compare", "word": "refuse", "input": "deny", "gold": "", "route": "compare"}
+{"id": 186, "group": "compare", "word": "rise", "input": "raise", "gold": "", "route": "compare"}
+{"id": 187, "group": "compare", "word": "teach", "input": "learn", "gold": "", "route": "compare"}
+{"id": 188, "group": "compare", "word": "discover", "input": "invent", "gold": "", "route": "compare"}
+{"id": 189, "group": "compare", "word": "journey", "input": "trip", "gold": "", "route": "compare"}
+{"id": 190, "group": "compare", "word": "goal", "input": "aim", "gold": "", "route": "compare"}
+{"id": 191, "group": "compare", "word": "mistake", "input": "error", "gold": "", "route": "compare"}
+{"id": 192, "group": "compare", "word": "story", "input": "tale", "gold": "", "route": "compare"}
+{"id": 193, "group": "compare", "word": "fear", "input": "anxiety", "gold": "", "route": "compare"}
+{"id": 194, "group": "compare", "word": "habit", "input": "routine", "gold": "", "route": "compare"}
+{"id": 195, "group": "compare", "word": "effective", "input": "efficient", "gold": "", "route": "compare"}
+{"id": 196, "group": "compare", "word": "simple", "input": "easy", "gold": "", "route": "compare"}
+{"id": 197, "group": "compare", "word": "lonely", "input": "alone", "gold": "", "route": "compare"}
+{"id": 198, "group": "compare", "word": "assure", "input": "ensure", "gold": "", "route": "compare"}
+{"id": 199, "group": "compare", "word": "ensure", "input": "insure", "gold": "", "route": "compare"}
+{"id": 200, "group": "compare", "word": "continual", "input": "continuous", "gold": "", "route": "compare"}
+{"id": 201, "group": "wordnet", "word": "antecedent", "input": "phrenology was an antecedent of modern neuroscience", "gold": "anything that precedes something similar in time", "route": "anything that precedes something similar in time"}
+{"id": 202, "group": "wordnet", "word": "generation", "input": "they had to wait a generation for that prejudice to fade", "gold": "the normal time between successive generations", "route": "the normal time between successive generations"}
+{"id": 203, "group": "wordnet", "word": "rank", "input": "how would you rank these students?", "gold": "assign a rank or rating to", "route": "assign a rank or rating to"}
+{"id": 204, "group": "wordnet", "word": "increase", "input": "the increase is scheduled for next month", "gold": "a change resulting in an increase", "route": "a change resulting in an increase"}
+{"id": 205, "group": "wordnet", "word": "reputation", "input": "he acquired a reputation as an actor before he started writing", "gold": "the general estimation that the public has for a person", "route": "the general estimation that the public has for a person"}
+{"id": 206, "group": "wordnet", "word": "skillful", "input": "a lesser-known but no less skillful composer", "gold": "having or showing knowledge and skill and aptitude", "route": "having or showing knowledge and skill and aptitude"}
+{"id": 207, "group": "wordnet", "word": "separation", "input": "the separation of wheat from chaff", "gold": "sorting one thing from others", "route": "sorting one thing from others"}
+{"id": 208, "group": "wordnet", "word": "rousing", "input": "tossed a rousing political comment into the conversation", "gold": "rousing to activity or heightened action as by spurring or goading", "route": "rousing to activity or heightened action as by spurring or goading"}
+{"id": 209, "group": "wordnet", "word": "cycle", "input": "a year constitutes a cycle of the seasons", "gold": "a single complete execution of a periodically repeated phenomenon", "route": "a single complete execution of a periodically repeated phenomenon"}
+{"id": 210, "group": "wordnet", "word": "occult", "input": "he is a student of the occult", "gold": "supernatural practices and techniques", "route": "supernatural practices and techniques"}
+{"id": 211, "group": "wordnet", "word": "gilded", "input": "the gilded and perfumed but inwardly rotten nobility", "gold": "based on pretense; deceptively pleasing", "route": "based on pretense; deceptively pleasing"}
+{"id": 212, "group": "wordnet", "word": "tape", "input": "he wrapped a tape around the package", "gold": "a long thin piece of cloth or paper as used for binding or fastening", "route": "a long thin piece of cloth or paper as used for binding or fastening"}
+{"id": 213, "group": "wordnet", "word": "reciprocal", "input": "risk is the reciprocal of safety", "gold": "something (a term or expression or concept) that has a reciprocal relation to something else", "route": "something (a term or expression or concept) that has a reciprocal relation to something else"}
+{"id": 214, "group": "wordnet", "word": "spectacle", "input": "the tragic spectacle of cripples trying to escape", "gold": "something or someone seen (especially a notable or unusual sight)", "route": "something or someone seen (especially a notable or unusual sight)"}
+{"id": 215, "group": "wordnet", "word": "head", "input": "matters came to a head yesterday", "gold": "a difficult juncture", "route": "a difficult juncture"}
+{"id": 216, "group": "wordnet", "word": "rugged", "input": "the rugged conditions of frontier life", "gold": "very difficult; severely testing stamina or resolution", "route": "very difficult; severely testing stamina or resolution"}
+{"id": 217, "group": "wordnet", "word": "redolent", "input": "cannot forbear to close on this redolent literary note\"- Wilder Hobson", "gold": "serving to bring to mind", "route": "serving to bring to mind"}
+{"id": 218, "group": "wordnet", "word": "intuition", "input": "he had an intuition that something had gone wrong", "gold": "an impression that something might be the case", "route": "an impression that something might be the case"}
+{"id": 219, "group": "wordnet", "word": "change", "input": "I paid with a twenty and pocketed the change", "gold": "the balance of money received when the amount you tender is greater than the amount due", "route": "the balance of money received when the amount you tender is greater than the amount due"}
+{"id": 220, "group": "wordnet", "word": "homely", "input": "letters to his son full of homely advice", "gold": "plain and unpretentious", "route": "plain and unpretentious"}
+{"id": 221, "group": "wordnet", "word": "register", "input": "Did this event register in your parents' minds?", "gold": "enter into someone's consciousness", "route": "enter into someone's consciousness"}
+{"id": 222, "group": "wordnet", "word": "improved", "input": "was proud of his improved grades", "gold": "become or made better in quality", "route": "become or made better in quality"}
+{"id": 223, "group": "wordnet", "word": "spanking", "input": "he gave the brat a good spanking", "gold": "the act of slapping on the buttocks", "route": "the act of slapping on the buttocks"}
+{"id": 224, "group": "wordnet", "word": "critical", "input": "a critical point in the campaign", "gold": "forming or having the nature of a turning point or crisis", "route": "forming or having the nature of a turning point or crisis"}
+{"id": 225, "group": "wordnet", "word": "distress", "input": "the patient appeared to be in distress", "gold": "extreme physical pain", "route": "extreme physical pain"}
+{"id": 226, "group": "wordnet", "word": "abstract", "input": "he loved her only in the abstract--not in person", "gold": "a concept or idea not associated with any specific instance", "route": "a concept or idea not associated with any specific instance"}
+{"id": 227, "group": "wordnet", "word": "spiritual", "input": "the vital transcendental soul belonging to the spiritual realm\"-Lewis Mumford", "gold": "lacking material body or form or substance", "route": "lacking material body or form or substance"}
+{"id": 228, "group": "wordnet", "word": "president", "input": "the President likes to jog every morning", "gold": "the person who holds the office of head of state of the United States government", "route": "the person who holds the office of head of state of the United States government"}
+{"id": 229, "group": "wordnet", "word": "brake", "input": "We had to brake suddenly when a chicken crossed the road", "gold": "stop travelling by applying a brake", "route": "stop travelling by applying a brake"}
+{"id": 230, "group": "wordnet", "word": "oracular", "input": "able by oracular means to expose a witch", "gold": "of or relating to an oracle", "route": "of or relating to an oracle"}
+{"id": 231, "group": "wordnet", "word": "shut", "input": "his eyes were shut against the sunlight", "gold": "used especially of mouth or eyes", "route": "used especially of mouth or eyes"}
+{"id": 232, "group": "wordnet", "word": "schism", "input": "another schism like that and they will wind up in bankruptcy", "gold": "division of a group into opposing factions", "route": "division of a group into opposing factions"}
+{"id": 233, "group": "wordnet", "word": "gentle", "input": "the gentle touch of her hand", "gold": "having or showing a kindly or tender nature", "route": "having or showing a kindly or tender nature"}
+{"id": 234, "group": "wordnet", "word": "seraphic", "input": "he imagined a seraphic presence in the room", "gold": "of or relating to an angel of the first order", "route": "of or relating to an angel of the first order"}
+{"id": 235, "group": "wordnet", "word": "dirty", "input": "the air near the foundry was always dirty", "gold": "spreading pollution or contamination; especially radioactive contamination", "route": "spreading pollution or contamination; especially radioactive contamination"}
+{"id": 236, "group": "wordnet", "word": "word", "input": "we had a word or two about it", "gold": "an exchange of views on some topic", "route": "an exchange of views on some topic"}
+{"id": 237, "group": "wordnet", "word": "pull", "input": "it was a long pull but we made it", "gold": "a sustained effort", "route": "a sustained effort"}
+{"id": 238, "group": "wordnet", "word": "swing", "input": "the party went with a swing", "gold": "a state of steady vigorous action that is characteristic of an activity", "route": "a state of steady vigorous action that is characteristic of an activity"}
+{"id": 239, "group": "wordnet", "word": "giving", "input": "he gave us the news and made a great show of the giving", "gold": "the imparting of news or promises etc.", "route": "the imparting of news or promises etc."}
+{"id": 240, "group": "wordnet", "word": "security", "input": "his pension gave him security in his old age", "gold": "defense against financial failure; financial independence", "route": "defense against financial failure; financial independence"}
+{"id": 241, "group": "wordnet", "word": "grassroots", "input": "the grassroots factor in making the decision", "gold": "fundamental", "route": "fundamental"}
+{"id": 242, "group": "wordnet", "word": "acclaim", "input": "the book met with modest acclaim", "gold": "enthusiastic approval", "route": "enthusiastic approval"}
+{"id": 243, "group": "wordnet", "word": "unwieldy", "input": "we set about towing the unwieldy structure into the shelter", "gold": "difficult to use or handle or manage because of size or weight or shape", "route": "difficult to use or handle or manage because of size or weight or shape"}
+{"id": 244, "group": "wordnet", "word": "trip", "input": "he heard the trip of women's feet overhead", "gold": "a light or nimble tread", "route": "a light or nimble tread"}
+{"id": 245, "group": "wordnet", "word": "tilt", "input": "the tower had a pronounced tilt", "gold": "the property possessed by a line or surface that departs from the vertical", "route": "the property possessed by a line or surface that departs from the vertical"}
+{"id": 246, "group": "wordnet", "word": "last", "input": "how long can a person last without food and water?", "gold": "continue to live through hardship or adversity", "route": "continue to live through hardship or adversity"}
+{"id": 247, "group": "wordnet", "word": "juncture", "input": "at that juncture he had no idea what to do", "gold": "a crisis situation or point in time when a critical decision must be made", "route": "a crisis situation or point in time when a critical decision must be made"}
+{"id": 248, "group": "wordnet", "word": "setup", "input": "it takes time to learn the setup around here", "gold": "the way something is organized or arranged", "route": "the way something is organized or arranged"}
+{"id": 249, "group": "wordnet", "word": "break", "input": "then there was a break in her voice", "gold": "an abrupt change in the tone or register of the voice (as at puberty or due to emotion)", "route": "an abrupt change in the tone or register of the voice (as at puberty or due to emotion)"}
+{"id": 250, "group": "wordnet", "word": "evasive", "input": "his answers were brief, constrained and evasive", "gold": "deliberately vague or ambiguous", "route": "deliberately vague or ambiguous"}
+{"id": 251, "group": "wordnet", "word": "evade", "input": "They tend to evade their responsibilities", "gold": "avoid or try to avoid fulfilling, answering, or performing (duties, questions, or issues)", "route": "avoid or try to avoid fulfilling, answering, or performing (duties, questions, or issues)"}
+{"id": 252, "group": "wordnet", "word": "population", "input": "the population seemed to be well fed and clothed", "gold": "the people who inhabit a territory or state", "route": "the people who inhabit a territory or state"}
+{"id": 253, "group": "wordnet", "word": "ironmonger", "input": "in Great Britain they used to call a hardware store an ironmonger's shop", "gold": "a store selling hardware", "route": "a store selling hardware"}
+{"id": 254, "group": "wordnet", "word": "surface", "input": "three quarters of the Earth's surface is covered by water", "gold": "the outermost level of the land or sea", "route": "the outermost level of the land or sea"}
+{"id": 255, "group": "wordnet", "word": "afield", "input": "such digressions can lead us too far afield", "gold": "off the subject; beyond the point at issue", "route": "off the subject; beyond the point at issue"}
+{"id": 256, "group": "wordnet", "word": "summer", "input": "they spent a lazy summer at the shore", "gold": "the warmest season of the year; in the northern hemisphere it extends from the summer solstice to the autumnal equinox", "route": "the warmest season of the year; in the northern hemisphere it extends from the summer solstice to the autumnal equinox"}
+{"id": 257, "group": "wordnet", "word": "initiation", "input": "his dullness was due to lack of initiation", "gold": "wisdom as evidenced by the possession of knowledge", "route": "wisdom as evidenced by the possession of knowledge"}
+{"id": 258, "group": "wordnet", "word": "expedient", "input": "was merciful only when mercy was expedient", "gold": "serving to promote your interest", "route": "serving to promote your interest"}
+{"id": 259, "group": "wordnet", "word": "decisive", "input": "had a decisive lead in the polls", "gold": "unmistakable", "route": "unmistakable"}
+{"id": 260, "group": "wordnet", "word": "compound", "input": "a blackberry is a compound fruit", "gold": "consisting of two or more substances or ingredients or elements or parts", "route": "consisting of two or more substances or ingredients or elements or parts"}
+{"id": 261, "group": "wordnet", "word": "upper", "input": "in the upper center of the picture", "gold": "higher in place or position", "route": "higher in place or position"}
+{"id": 262, "group": "wordnet", "word": "format", "input": "Please format this disk before entering data!", "gold": "divide (a disk) into marked sectors so that it may store data", "route": "divide (a disk) into marked sectors so that it may store data"}
+{"id": 263, "group": "wordnet", "word": "leash", "input": "he's always gotten a long leash", "gold": "a figurative restraint", "route": "a figurative restraint"}
+{"id": 264, "group": "wordnet", "word": "flat", "input": "found himself lying flat on the floor", "gold": "stretched out and lying at full length along the ground", "route": "stretched out and lying at full length along the ground"}
+{"id": 265, "group": "wordnet", "word": "terror", "input": "he was the terror of the neighborhood", "gold": "a person who inspires fear or dread", "route": "a person who inspires fear or dread"}
+{"id": 266, "group": "wordnet", "word": "oath", "input": "they took an oath of allegiance", "gold": "a solemn promise, usually invoking a divine witness, regarding your future acts or behavior", "route": "a solemn promise, usually invoking a divine witness, regarding your future acts or behavior"}
+{"id": 267, "group": "wordnet", "word": "command", "input": "the corporation has just undergone a change in command", "gold": "a position of highest authority", "route": "a position of highest authority"}
+{"id": 268, "group": "wordnet", "word": "scrimy", "input": "worry about the gossip and secretiveness and other scrimy sides\"- Al Hine", "gold": "dirty and disgusting", "route": "dirty and disgusting"}
+{"id": 269, "group": "wordnet", "word": "beat", "input": "he could feel the beat of her heart", "gold": "the rhythmic contraction and expansion of the arteries with each beat of the heart", "route": "the rhythmic contraction and expansion of the arteries with each beat of the heart"}
+{"id": 270, "group": "wordnet", "word": "galaxy", "input": "`extragalactic nebula' is a former name for `galaxy'", "gold": "(astronomy) a collection of star systems; any of the billions of systems each having many stars and nebulae and dust", "route": "(astronomy) a collection of star systems; any of the billions of systems each having many stars and nebulae and dust"}
+{"id": 271, "group": "wordnet", "word": "connection", "input": "there was a connection between eating that pickle and having that nightmare", "gold": "a relation between things or events (as in the case of one causing the other or sharing features with it)", "route": "a relation between things or events (as in the case of one causing the other or sharing features with it)"}
+{"id": 272, "group": "wordnet", "word": "operating", "input": "the operating conditions of the oxidation pond", "gold": "involved in a kind of operation", "route": "involved in a kind of operation"}
+{"id": 273, "group": "wordnet", "word": "automaton", "input": "only an automaton wouldn't have noticed", "gold": "someone who acts or responds in a mechanical or apathetic way", "route": "someone who acts or responds in a mechanical or apathetic way"}
+{"id": 274, "group": "wordnet", "word": "frenzied", "input": "a frenzied look in his eye", "gold": "excessively agitated; distraught with fear or other violent emotion", "route": "excessively agitated; distraught with fear or other violent emotion"}
+{"id": 275, "group": "wordnet", "word": "feeling", "input": "I disliked him and the feeling was mutual", "gold": "the experiencing of affective and emotional states", "route": "the experiencing of affective and emotional states"}
+{"id": 276, "group": "wordnet", "word": "sitting", "input": "he wanted his portrait painted but couldn't spare time for the sitting", "gold": "(photography) the act of assuming a certain position (as for a photograph or portrait)", "route": "(photography) the act of assuming a certain position (as for a photograph or portrait)"}
+{"id": 277, "group": "wordnet", "word": "stay", "input": "You can stay with me while you are in town", "gold": "dwell", "route": "dwell"}
+{"id": 278, "group": "wordnet", "word": "organize", "input": "Can you help me organize my files?", "gold": "bring order and organization to", "route": "bring order and organization to"}
+{"id": 279, "group": "wordnet", "word": "tension", "input": "there is a tension between these approaches to understanding history", "gold": "a balance between and interplay of opposing elements or tendencies (especially in art or literature)", "route": "a balance between and interplay of opposing elements or tendencies (especially in art or literature)"}
+{"id": 280, "group": "wordnet", "word": "grip", "input": "he was in the grip of a powerful emotion", "gold": "an intellectual hold or understanding", "route": "an intellectual hold or understanding"}
+{"id": 281, "group": "wordnet", "word": "intrusive", "input": "an intrusive arm of the sea", "gold": "thrusting inward", "route": "thrusting inward"}
+{"id": 282, "group": "wordnet", "word": "kinship", "input": "felt a deep kinship with the other students", "gold": "a close connection marked by community of interests or similarity in nature or character", "route": "a close connection marked by community of interests or similarity in nature or character"}
+{"id": 283, "group": "wordnet", "word": "creation", "input": "from its creation the plan was doomed to failure", "gold": "the event that occurred at the beginning of something", "route": "the event that occurred at the beginning of something"}
+{"id": 284, "group": "wordnet", "word": "impression", "input": "I wanted to create an impression of success", "gold": "an outward appearance", "route": "an outward appearance"}
+{"id": 285, "group": "wordnet", "word": "therefrom", "input": "public interest and a policy deriving therefrom", "gold": "from that circumstance or source", "route": "from that circumstance or source"}
+{"id": 286, "group": "wordnet", "word": "form", "input": "he was at the top of his form", "gold": "an ability to perform well", "route": "an ability to perform well"}
+{"id": 287, "group": "wordnet", "word": "clouded", "input": "his face was clouded with unhappiness", "gold": "made troubled or apprehensive or distressed in appearance", "route": "made troubled or apprehensive or distressed in appearance"}
+{"id": 288, "group": "wordnet", "word": "mold", "input": "a gelatin dessert made in a mold", "gold": "a dish or dessert that is formed in or on a mold", "route": "a dish or dessert that is formed in or on a mold"}
+{"id": 289, "group": "wordnet", "word": "hollow", "input": "he built himself a cabin in a hollow high up in the Appalachians", "gold": "a small valley between mountains", "route": "a small valley between mountains"}
+{"id": 290, "group": "wordnet", "word": "hair", "input": "each hair consists of layers of dead keratinized cells", "gold": "a covering for the body (or parts of it) consisting of a dense growth of threadlike structures (as on the human head); helps to prevent heat loss", "route": "a covering for the body (or parts of it) consisting of a dense growth of threadlike structures (as on the human head); helps to prevent heat loss"}
+{"id": 291, "group": "wordnet", "word": "submission", "input": "his submission to the will of God", "gold": "the condition of having submitted to control by someone or something else", "route": "the condition of having submitted to control by someone or something else"}
+{"id": 292, "group": "wordnet", "word": "sexual", "input": "the intimate (or sexual) relations between husband and wife", "gold": "involved in a sexual relationship", "route": "involved in a sexual relationship"}
+{"id": 293, "group": "wordnet", "word": "fluidity", "input": "a charming Oriental fluidity of manner", "gold": "a changeable quality", "route": "a changeable quality"}
+{"id": 294, "group": "wordnet", "word": "unguarded", "input": "his unguarded queen was open to attack", "gold": "lacking protection or a guard", "route": "lacking protection or a guard"}
+{"id": 295, "group": "wordnet", "word": "virus", "input": "bigotry is a virus that must not be allowed to spread", "gold": "a harmful or corrupting agency", "route": "a harmful or corrupting agency"}
+{"id": 296, "group": "wordnet", "word": "click", "input": "a click on the right button for example", "gold": "depression of a button on a computer mouse", "route": "depression of a button on a computer mouse"}
+{"id": 297, "group": "wordnet", "word": "yellow", "input": "the little yellow stain of treason\"-M.W.Straight", "gold": "cowardly or treacherous", "route": "cowardly or treacherous"}
+{"id": 298, "group": "wordnet", "word": "featured", "input": "a featured item at the sale", "gold": "made a feature or highlight; given prominence", "route": "made a feature or highlight; given prominence"}
+{"id": 299, "group": "wordnet", "word": "solution", "input": "they were trying to find a peaceful solution", "gold": "a statement that solves a problem or explains how to solve the problem", "route": "a statement that solves a problem or explains how to solve the problem"}
+{"id": 300, "group": "wordnet", "word": "bubble", "input": "he didn't want to burst the newcomer's bubble", "gold": "an impracticable and illusory idea", "route": "an impracticable and illusory idea"}
+{"id": 301, "group": "wordnet", "word": "totality", "input": "the totality of war and its consequences", "gold": "the quality of being complete and indiscriminate", "route": "the quality of being complete and indiscriminate"}
+{"id": 302, "group": "wordnet", "word": "filled", "input": "a large hall filled with rows of desks", "gold": "(usually followed by `with' or used as a combining form) generously supplied with", "route": "(usually followed by `with' or used as a combining form) generously supplied with"}
+{"id": 303, "group": "wordnet", "word": "school", "input": "the school was founded in 1900", "gold": "an educational institution", "route": "an educational institution"}
+{"id": 304, "group": "wordnet", "word": "somehow", "input": "he expected somehow to discover a woman who would love him", "gold": "in some unspecified way or manner; or by some unspecified means", "route": "in some unspecified way or manner; or by some unspecified means"}
+{"id": 305, "group": "wordnet", "word": "meaty", "input": "enough of vegetarianism; let's have a meaty meal", "gold": "like or containing meat", "route": "like or containing meat"}
+{"id": 306, "group": "wordnet", "word": "fine", "input": "the fine hand of a master", "gold": "characterized by elegance or refinement or accomplishment", "route": "characterized by elegance or refinement or accomplishment"}
+{"id": 307, "group": "wordnet", "word": "reverse", "input": "we thought Sue was older than Bill but just the reverse was true", "gold": "a relation of direct opposition", "route": "a relation of direct opposition"}
+{"id": 308, "group": "wordnet", "word": "hungry", "input": "a world full of hungry people", "gold": "feeling hunger; feeling a need or desire to eat food", "route": "feeling hunger; feeling a need or desire to eat food"}
+{"id": 309, "group": "wordnet", "word": "kiss", "input": "there was a brief kiss of their hands in passing", "gold": "a light glancing touch", "route": "a light glancing touch"}
+{"id": 310, "group": "wordnet", "word": "fender", "input": "in Britain they call a fender a wing", "gold": "a barrier that surrounds the wheels of a vehicle to block splashing water or mud", "route": "a barrier that surrounds the wheels of a vehicle to block splashing water or mud"}
+{"id": 311, "group": "wordnet", "word": "decadent", "input": "a decadent life of excessive money and no sense of responsibility", "gold": "marked by excessive self-indulgence and moral decay", "route": "marked by excessive self-indulgence and moral decay"}
+{"id": 312, "group": "wordnet", "word": "backing", "input": "his vigorous backing of the conservatives got him in trouble with progressives", "gold": "the act of providing approval and support", "route": "the act of providing approval and support"}
+{"id": 313, "group": "wordnet", "word": "real", "input": "it's no penny-ante job--he's making real money", "gold": "no less than what is stated; worthy of the name", "route": "no less than what is stated; worthy of the name"}
+{"id": 314, "group": "wordnet", "word": "array", "input": "an array of troops in battle order", "gold": "an orderly arrangement", "route": "an orderly arrangement"}
+{"id": 315, "group": "wordnet", "word": "foulness", "input": "he understood the foulness of sin", "gold": "disgusting wickedness and immorality", "route": "disgusting wickedness and immorality"}
+{"id": 316, "group": "wordnet", "word": "defense", "input": "he offered a persuasive defense of the theory", "gold": "the justification for some act or belief", "route": "the justification for some act or belief"}
+{"id": 317, "group": "wordnet", "word": "clamber", "input": "reaching the crest was a real clamber", "gold": "an awkward climb", "route": "an awkward climb"}
+{"id": 318, "group": "wordnet", "word": "leak", "input": "he had to take a leak", "gold": "a euphemism for urination", "route": "a euphemism for urination"}
+{"id": 319, "group": "wordnet", "word": "flatness", "input": "the almost self-conscious flatness of Hemingway's style", "gold": "a want of animation or brilliance", "route": "a want of animation or brilliance"}
+{"id": 320, "group": "wordnet", "word": "relation", "input": "he was the hero according to his own relation", "gold": "an act of narration", "route": "an act of narration"}
+{"id": 321, "group": "wordnet", "word": "rational", "input": "the triumph of the rational over the animal side of man", "gold": "of or associated with or requiring the use of the mind", "route": "of or associated with or requiring the use of the mind"}
+{"id": 322, "group": "wordnet", "word": "principle", "input": "the principle of the conservation of mass", "gold": "a rule or law concerning a natural phenomenon or the function of a complex system", "route": "a rule or law concerning a natural phenomenon or the function of a complex system"}
+{"id": 323, "group": "wordnet", "word": "national", "input": "isolationism is a strictly national policy", "gold": "limited to or in the interests of a particular nation", "route": "limited to or in the interests of a particular nation"}
+{"id": 324, "group": "wordnet", "word": "lustrous", "input": "she brushed her hair until it fell in lustrous auburn waves", "gold": "made smooth and bright by or as if by rubbing; reflecting a sheen or glow", "route": "made smooth and bright by or as if by rubbing; reflecting a sheen or glow"}
+{"id": 325, "group": "wordnet", "word": "plump", "input": "the anchor fell plump into the sea", "gold": "straight down especially heavily or abruptly", "route": "straight down especially heavily or abruptly"}
+{"id": 326, "group": "wordnet", "word": "erect", "input": "for a dog, an erect tail indicates aggression", "gold": "upright in position or posture", "route": "upright in position or posture"}
+{"id": 327, "group": "wordnet", "word": "model", "input": "the computer program was based on a model of the circulatory and respiratory systems", "gold": "a hypothetical description of a complex entity or process", "route": "a hypothetical description of a complex entity or process"}
+{"id": 328, "group": "wordnet", "word": "sweetness", "input": "he was charmed by the sweetness of her manner", "gold": "the quality of giving pleasure", "route": "the quality of giving pleasure"}
+{"id": 329, "group": "wordnet", "word": "jazz", "input": "don't give me any of that jazz", "gold": "empty rhetoric or insincere or exaggerated talk", "route": "empty rhetoric or insincere or exaggerated talk"}
+{"id": 330, "group": "wordnet", "word": "foremost", "input": "he put his best foot foremost", "gold": "prominently forward", "route": "prominently forward"}
+{"id": 331, "group": "wordnet", "word": "shot", "input": "I caught him with a solid shot to the chin", "gold": "a blow hard enough to cause injury", "route": "a blow hard enough to cause injury"}
+{"id": 332, "group": "wordnet", "word": "actually", "input": "I'm not all that surprised actually", "gold": "as a sentence modifier to add slight emphasis", "route": "as a sentence modifier to add slight emphasis"}
+{"id": 333, "group": "wordnet", "word": "salt", "input": "people used to salt meats on ships", "gold": "preserve with salt", "route": "preserve with salt"}
+{"id": 334, "group": "wordnet", "word": "headlong", "input": "he fell headlong in love with his cousin", "gold": "in a hasty and foolhardy manner", "route": "in a hasty and foolhardy manner"}
+{"id": 335, "group": "wordnet", "word": "light", "input": "the dancer was light and graceful", "gold": "moving easily and quickly; nimble", "route": "moving easily and quickly; nimble"}
+{"id": 336, "group": "wordnet", "word": "dreary", "input": "a series of dreary dinner parties", "gold": "lacking in liveliness or charm or surprise", "route": "lacking in liveliness or charm or surprise"}
+{"id": 337, "group": "wordnet", "word": "ping", "input": "I'll ping my accountant--April 15 is nearing", "gold": "contact, usually in order to remind of something", "route": "contact, usually in order to remind of something"}
+{"id": 338, "group": "wordnet", "word": "indeed", "input": "Wants to marry the butler? Indeed!", "gold": "(used as an interjection) an expression of surprise or skepticism or irony etc.", "route": "(used as an interjection) an expression of surprise or skepticism or irony etc."}
+{"id": 339, "group": "wordnet", "word": "common", "input": "it is common knowledge that she lives alone", "gold": "having no special distinction or quality; widely known or commonly encountered; average or ordinary or usual", "route": "having no special distinction or quality; widely known or commonly encountered; average or ordinary or usual"}
+{"id": 340, "group": "wordnet", "word": "sound", "input": "a sound approach to the problem", "gold": "exercising or showing good judgment", "route": "exercising or showing good judgment"}
+{"id": 341, "group": "wordnet", "word": "nasty", "input": "Will he say nasty things at my funeral?\"- Ezra Pound", "gold": "offensive or even (of persons) malicious", "route": "offensive or even (of persons) malicious"}
+{"id": 342, "group": "wordnet", "word": "thence", "input": "we were young and thence optimistic", "gold": "(used to introduce a logical conclusion) from that fact or reason or as a result", "route": "(used to introduce a logical conclusion) from that fact or reason or as a result"}
+{"id": 343, "group": "wordnet", "word": "labor", "input": "she was in labor for six hours", "gold": "concluding state of pregnancy; from the onset of contractions to the birth of a child", "route": "concluding state of pregnancy; from the onset of contractions to the birth of a child"}
+{"id": 344, "group": "wordnet", "word": "conflict", "input": "he noticed a conflict in the dates of the two meetings", "gold": "an incompatibility of dates or events", "route": "an incompatibility of dates or events"}
+{"id": 345, "group": "wordnet", "word": "bloody", "input": "the effects will be violent and probably bloody", "gold": "having or covered with or accompanied by blood", "route": "having or covered with or accompanied by blood"}
+{"id": 346, "group": "wordnet", "word": "muscular", "input": "the muscular and passionate Fifth Symphony", "gold": "having or suggesting great physical power or force", "route": "having or suggesting great physical power or force"}
+{"id": 347, "group": "wordnet", "word": "audacity", "input": "he had the audacity to question my decision", "gold": "aggressive boldness or unmitigated effrontery", "route": "aggressive boldness or unmitigated effrontery"}
+{"id": 348, "group": "wordnet", "word": "portfolio", "input": "the artist had put together a portfolio of his work", "gold": "a set of pieces of creative work collected to be shown to potential customers or employers", "route": "a set of pieces of creative work collected to be shown to potential customers or employers"}
+{"id": 349, "group": "wordnet", "word": "animated", "input": "became very animated when he heard the good news", "gold": "having life or vigor or spirit", "route": "having life or vigor or spirit"}
+{"id": 350, "group": "wordnet", "word": "background", "input": "he posed her against a background of rolling hills", "gold": "the part of a scene (or picture) that lies behind objects in the foreground", "route": "the part of a scene (or picture) that lies behind objects in the foreground"}
+{"id": 351, "group": "wordnet", "word": "thickly", "input": "we were visiting a small, thickly walled and lovely town with straggling outskirt", "gold": "with thickness; in a thick manner", "route": "with thickness; in a thick manner"}
+{"id": 352, "group": "wordnet", "word": "instead", "input": "he didn't call; rather (or instead), he wrote her a letter", "gold": "on the contrary", "route": "on the contrary"}
+{"id": 353, "group": "wordnet", "word": "credit", "input": "she already had several performances to her credit\";", "gold": "used in the phrase `to your credit' in order to indicate an achievement deserving praise", "route": "used in the phrase `to your credit' in order to indicate an achievement deserving praise"}
+{"id": 354, "group": "wordnet", "word": "unknown", "input": "they came like angels out the unknown", "gold": "an unknown and unexplored region", "route": "an unknown and unexplored region"}
+{"id": 355, "group": "wordnet", "word": "official", "input": "the election returns are now official", "gold": "verified officially", "route": "verified officially"}
+{"id": 356, "group": "wordnet", "word": "price", "input": "he puts a high price on his services", "gold": "the property of having material worth (often indicated by the amount of money something would bring if sold)", "route": "the property of having material worth (often indicated by the amount of money something would bring if sold)"}
+{"id": 357, "group": "wordnet", "word": "advance", "input": "Can you advance me some money?", "gold": "pay in advance", "route": "pay in advance"}
+{"id": 358, "group": "wordnet", "word": "outboard", "input": "the outboard section of a wing", "gold": "located away from the midline of a vessel or aircraft", "route": "located away from the midline of a vessel or aircraft"}
+{"id": 359, "group": "wordnet", "word": "fatigue", "input": "he was suffering from museum fatigue", "gold": "(always used with a modifier) boredom resulting from overexposure to something", "route": "(always used with a modifier) boredom resulting from overexposure to something"}
+{"id": 360, "group": "wordnet", "word": "waters", "input": "before a woman gives birth her waters break", "gold": "the serous fluid in which the embryo is suspended inside the amnion", "route": "the serous fluid in which the embryo is suspended inside the amnion"}
+{"id": 361, "group": "wordnet", "word": "explain", "input": "Her recent divorce may explain her reluctance to date again", "gold": "serve as a reason or cause or justification of", "route": "serve as a reason or cause or justification of"}
+{"id": 362, "group": "wordnet", "word": "depravity", "input": "its brothels, its opium parlors, its depravity", "gold": "moral perversion; impairment of virtue and moral principles", "route": "moral perversion; impairment of virtue and moral principles"}
+{"id": 363, "group": "wordnet", "word": "privately", "input": "some member of his own party hoped privately for his defeat", "gold": "kept private or confined to those intimately concerned", "route": "kept private or confined to those intimately concerned"}
+{"id": 364, "group": "wordnet", "word": "undecided", "input": "too many voters still declare they are undecided", "gold": "characterized by indecision", "route": "characterized by indecision"}
+{"id": 365, "group": "wordnet", "word": "endlessly", "input": "the Nubian desert seemed to stretch out before them endlessly", "gold": "(spatial sense) without bounds", "route": "(spatial sense) without bounds"}
+{"id": 366, "group": "wordnet", "word": "carrier", "input": "the bonds were transmitted by carrier", "gold": "someone whose employment involves carrying something", "route": "someone whose employment involves carrying something"}
+{"id": 367, "group": "wordnet", "word": "wildness", "input": "the element of wildness in his behavior was a protest against repressive convention", "gold": "an unruly disposition to do as one pleases", "route": "an unruly disposition to do as one pleases"}
+{"id": 368, "group": "wordnet", "word": "whack", "input": "he gave the table a whack", "gold": "the act of hitting vigorously", "route": "the act of hitting vigorously"}
+{"id": 369, "group": "wordnet", "word": "juggle", "input": "She had to juggle her job and her children", "gold": "deal with simultaneously", "route": "deal with simultaneously"}
+{"id": 370, "group": "wordnet", "word": "release", "input": "there was a sudden release of oxygen", "gold": "a process that liberates or discharges something", "route": "a process that liberates or discharges something"}
+{"id": 371, "group": "wordnet", "word": "ballpark", "input": "take me out to the ballpark", "gold": "a facility in which ball games are played (especially baseball games)", "route": "a facility in which ball games are played (especially baseball games)"}
+{"id": 372, "group": "wordnet", "word": "syncretism", "input": "a syncretism of material and immaterial theories", "gold": "the union (or attempted fusion) of different systems of thought or belief (especially in religion or philosophy)", "route": "the union (or attempted fusion) of different systems of thought or belief (especially in religion or philosophy)"}
+{"id": 373, "group": "wordnet", "word": "trample", "input": "he heard the trample of many feet", "gold": "the sound of heavy treading or stomping", "route": "the sound of heavy treading or stomping"}
+{"id": 374, "group": "wordnet", "word": "middle", "input": "A whole is that which has beginning, middle, and end\"- Aristotle", "gold": "an intermediate part or section", "route": "an intermediate part or section"}
+{"id": 375, "group": "wordnet", "word": "left", "input": "I rarely lose a left-hand glove", "gold": "intended for the left hand", "route": "intended for the left hand"}
+{"id": 376, "group": "wordnet", "word": "cover", "input": "this should cover everyone in the group", "gold": "include in scope; include as part of something broader; have as one's sphere or territory", "route": "include in scope; include as part of something broader; have as one's sphere or territory"}
+{"id": 377, "group": "wordnet", "word": "shoeshine", "input": "he charged a dollar for a shoeshine", "gold": "the act of shining shoes", "route": "the act of shining shoes"}
+{"id": 378, "group": "wordnet", "word": "daredevil", "input": "a daredevil test pilot having the right stuff", "gold": "presumptuously daring", "route": "presumptuously daring"}
+{"id": 379, "group": "wordnet", "word": "doomed", "input": "the black spot told the old sailor he was doomed", "gold": "marked for certain death", "route": "marked for certain death"}
+{"id": 380, "group": "wordnet", "word": "sector", "input": "he was helpless in an important sector of his life", "gold": "a particular aspect of life or activity", "route": "a particular aspect of life or activity"}
+{"id": 381, "group": "wordnet", "word": "clockwise", "input": "please move clockwise in a circle", "gold": "in the direction that the hands of a clock move", "route": "in the direction that the hands of a clock move"}
+{"id": 382, "group": "wordnet", "word": "skin", "input": "your skin is the largest organ of your body", "gold": "a natural protective body covering and site of the sense of touch", "route": "a natural protective body covering and site of the sense of touch"}
+{"id": 383, "group": "wordnet", "word": "attentive", "input": "the nurse was attentive to her patient", "gold": "(often followed by `to') giving care or attention", "route": "(often followed by `to') giving care or attention"}
+{"id": 384, "group": "wordnet", "word": "rotate", "input": "ballet dancers can rotate their legs out by 90 degrees", "gold": "turn outward", "route": "turn outward"}
+{"id": 385, "group": "wordnet", "word": "adhesion", "input": "the adhesion of Seville was decisive", "gold": "faithful support for a cause or political party or religion", "route": "faithful support for a cause or political party or religion"}
+{"id": 386, "group": "wordnet", "word": "retard", "input": "The brain damage will retard the child's language development", "gold": "slow the growth or development of", "route": "slow the growth or development of"}
+{"id": 387, "group": "wordnet", "word": "vertical", "input": "the monument consists of two vertical pillars supporting a horizontal slab", "gold": "at right angles to the plane of the horizon or a base line", "route": "at right angles to the plane of the horizon or a base line"}
+{"id": 388, "group": "wordnet", "word": "beyond", "input": "agreed to provide essentials but nothing beyond", "gold": "in addition", "route": "in addition"}
+{"id": 389, "group": "wordnet", "word": "ahead", "input": "the horse was three lengths ahead going into the home stretch", "gold": "leading or ahead in a competition", "route": "leading or ahead in a competition"}
+{"id": 390, "group": "wordnet", "word": "balance", "input": "he took what he wanted and I got the balance", "gold": "something left after other parts have been taken away", "route": "something left after other parts have been taken away"}
+{"id": 391, "group": "wordnet", "word": "make", "input": "She may not make the grade", "gold": "reach a goal, e.g., \"make the first team\"", "route": "reach a goal, e.g., \"make the first team\""}
+{"id": 392, "group": "wordnet", "word": "bondage", "input": "a self freed from the bondage of time", "gold": "the state of being under the control of a force or influence or abstract power", "route": "the state of being under the control of a force or influence or abstract power"}
+{"id": 393, "group": "wordnet", "word": "risky", "input": "anything that promises to pay too much can't help being risky", "gold": "not financially safe or secure", "route": "not financially safe or secure"}
+{"id": 394, "group": "wordnet", "word": "barnburner", "input": "the rock concert was a real barnburner", "gold": "an impressively successful event", "route": "an impressively successful event"}
+{"id": 395, "group": "wordnet", "word": "orient", "input": "The dean of students tries to orient the freshmen", "gold": "familiarize (someone) with new surroundings or circumstances", "route": "familiarize (someone) with new surroundings or circumstances"}
+{"id": 396, "group": "wordnet", "word": "accessible", "input": "readily accessible to the nonprofessional reader", "gold": "capable of being read with comprehension", "route": "capable of being read with comprehension"}
+{"id": 397, "group": "wordnet", "word": "trust", "input": "they set up the trust in the hope of gaining a monopoly", "gold": "a consortium of independent organizations formed to limit competition by controlling the production and distribution of a product or service", "route": "a consortium of independent organizations formed to limit competition by controlling the production and distribution of a product or service"}
+{"id": 398, "group": "wordnet", "word": "never", "input": "bringing up children is never easy", "gold": "not at all; certainly not; not in any circumstances", "route": "not at all; certainly not; not in any circumstances"}
+{"id": 399, "group": "wordnet", "word": "collocate", "input": "The words 'new' and 'world' collocate", "gold": "have a strong tendency to occur side by side", "route": "have a strong tendency to occur side by side"}
+{"id": 400, "group": "wordnet", "word": "touch", "input": "there was a touch of sarcasm in his tone", "gold": "a suggestion of some quality", "route": "a suggestion of some quality"}
+{"id": 401, "group": "wordnet", "word": "contact", "input": "her fingers came in contact with the light switch", "gold": "the act of touching physically", "route": "the act of touching physically"}
+{"id": 402, "group": "wordnet", "word": "impulsive", "input": "liable to such impulsive acts as hugging strangers", "gold": "characterized by undue haste and lack of thought or deliberation", "route": "characterized by undue haste and lack of thought or deliberation"}
+{"id": 403, "group": "wordnet", "word": "image", "input": "she's the very image of her mother", "gold": "someone who closely resembles a famous person (especially an actor)", "route": "someone who closely resembles a famous person (especially an actor)"}
+{"id": 404, "group": "wordnet", "word": "untrue", "input": "is untrue to his highest opportunity and duty\"-Bruno Laske", "gold": "not true to an obligation or trust", "route": "not true to an obligation or trust"}
+{"id": 405, "group": "wordnet", "word": "accuracy", "input": "the atomic clock enabled scientists to measure time with much greater accuracy", "gold": "(mathematics) the number of significant figures given in a number", "route": "(mathematics) the number of significant figures given in a number"}
+{"id": 406, "group": "wordnet", "word": "dramatic", "input": "a dramatic entrance in a swirling cape", "gold": "suitable to or characteristic of drama", "route": "suitable to or characteristic of drama"}
+{"id": 407, "group": "wordnet", "word": "share", "input": "death gets more than its share of attention from theologians", "gold": "the allotment of some amount by dividing something", "route": "the allotment of some amount by dividing something"}
+{"id": 408, "group": "wordnet", "word": "banner", "input": "a banner year for the company", "gold": "unusually good; outstanding", "route": "unusually good; outstanding"}
+{"id": 409, "group": "wordnet", "word": "gravity", "input": "the more remote the body the less the gravity", "gold": "(physics) the force of attraction between all masses in the universe; especially the attraction of the earth's mass for bodies near its surface", "route": "(physics) the force of attraction between all masses in the universe; especially the attraction of the earth's mass for bodies near its surface"}
+{"id": 410, "group": "wordnet", "word": "violent", "input": "her dress was a violent red", "gold": "(of colors or sounds) intensely vivid or loud", "route": "(of colors or sounds) intensely vivid or loud"}
+{"id": 411, "group": "wordnet", "word": "meagerly", "input": "these voices are meagerly represented at the conference", "gold": "to a meager degree or in a meager manner", "route": "to a meager degree or in a meager manner"}
+{"id": 412, "group": "wordnet", "word": "unruly", "input": "the little boy's parents think he is spirited, but his teacher finds him unruly", "gold": "of persons", "route": "of persons"}
+{"id": 413, "group": "wordnet", "word": "wound", "input": "deep in her breast lives the silent wound", "gold": "a figurative injury (to your feelings or pride)", "route": "a figurative injury (to your feelings or pride)"}
+{"id": 414, "group": "wordnet", "word": "premium", "input": "they encouraged customers with a premium for loyal patronage", "gold": "a prize, bonus, or award given as an inducement to purchase products, enter competitions initiated by business interests, etc.", "route": "a prize, bonus, or award given as an inducement to purchase products, enter competitions initiated by business interests, etc."}
+{"id": 415, "group": "wordnet", "word": "ribbing", "input": "his ribbing was gentle but persistent", "gold": "the act of harassing someone playfully or maliciously (especially by ridicule); provoking someone with persistent annoyances", "route": "the act of harassing someone playfully or maliciously (especially by ridicule); provoking someone with persistent annoyances"}
+{"id": 416, "group": "wordnet", "word": "thick", "input": "the thick speech of a drunkard", "gold": "spoken as if with a thick tongue", "route": "spoken as if with a thick tongue"}
+{"id": 417, "group": "wordnet", "word": "close", "input": "kept a close watch on expenditures", "gold": "rigorously attentive; strict and thorough", "route": "rigorously attentive; strict and thorough"}
+{"id": 418, "group": "wordnet", "word": "occupation", "input": "he missed the bell in his occupation with the computer game", "gold": "any activity that occupies a person's attention", "route": "any activity that occupies a person's attention"}
+{"id": 419, "group": "wordnet", "word": "fight", "input": "the team was full of fight", "gold": "an aggressive willingness to compete", "route": "an aggressive willingness to compete"}
+{"id": 420, "group": "wordnet", "word": "casually", "input": "he dealt with his course work casually", "gold": "not methodically or according to plan", "route": "not methodically or according to plan"}
+{"id": 421, "group": "wordnet", "word": "world", "input": "they consider the church to be independent of the world", "gold": "the concerns of this life as distinguished from heaven and the afterlife", "route": "the concerns of this life as distinguished from heaven and the afterlife"}
+{"id": 422, "group": "wordnet", "word": "unhampered", "input": "the new stock market was unhampered by tradition", "gold": "not slowed or blocked or interfered with", "route": "not slowed or blocked or interfered with"}
+{"id": 423, "group": "wordnet", "word": "stuff", "input": "it was stuff I had heard before", "gold": "information in some unspecified form", "route": "information in some unspecified form"}
+{"id": 424, "group": "wordnet", "word": "emergence", "input": "figurines presage the emergence of sculpture in Greece", "gold": "the gradual beginning or coming forth", "route": "the gradual beginning or coming forth"}
+{"id": 425, "group": "wordnet", "word": "down", "input": "the factory went down during the strike", "gold": "in an inactive or inoperative state", "route": "in an inactive or inoperative state"}
+{"id": 426, "group": "wordnet", "word": "untried", "input": "an illustrator untried in mural painting", "gold": "not tried or tested by experience", "route": "not tried or tested by experience"}
+{"id": 427, "group": "wordnet", "word": "improper", "input": "slightly improper to dine alone with a married man", "gold": "not suitable or right or appropriate", "route": "not suitable or right or appropriate"}
+{"id": 428, "group": "wordnet", "word": "clear", "input": "the letter brought back a clear image of his grandfather", "gold": "clear and distinct to the senses; easily perceptible", "route": "clear and distinct to the senses; easily perceptible"}
+{"id": 429, "group": "wordnet", "word": "black", "input": "his shirt was black within an hour", "gold": "soiled with dirt or soot", "route": "soiled with dirt or soot"}
+{"id": 430, "group": "wordnet", "word": "starvation", "input": "they were charged with the starvation of children in their care", "gold": "the act of depriving of food or subjecting to famine", "route": "the act of depriving of food or subjecting to famine"}
+{"id": 431, "group": "wordnet", "word": "fouled", "input": "breathing air fouled and darkened with factory soot", "gold": "made dirty or foul", "route": "made dirty or foul"}
+{"id": 432, "group": "wordnet", "word": "subtlety", "input": "you had to admire the subtlety of the distinctions he drew", "gold": "the quality of being difficult to detect or analyze", "route": "the quality of being difficult to detect or analyze"}
+{"id": 433, "group": "wordnet", "word": "stenograph", "input": "The students were able to stenograph and record the conversation", "gold": "write in shorthand", "route": "write in shorthand"}
+{"id": 434, "group": "wordnet", "word": "dear", "input": "my sisters and brothers are near and dear", "gold": "with or in a close or intimate relationship", "route": "with or in a close or intimate relationship"}
+{"id": 435, "group": "wordnet", "word": "insensible", "input": "he lay insensible where he had fallen", "gold": "unresponsive to stimulation", "route": "unresponsive to stimulation"}
+{"id": 436, "group": "wordnet", "word": "passive", "input": "`The ball was thrown' is an abbreviated passive", "gold": "the voice used to indicate that the grammatical subject of the verb is the recipient (not the source) of the action denoted by the verb", "route": "the voice used to indicate that the grammatical subject of the verb is the recipient (not the source) of the action denoted by the verb"}
+{"id": 437, "group": "wordnet", "word": "beneficent", "input": "the most beneficent regime in history", "gold": "doing or producing good", "route": "doing or producing good"}
+{"id": 438, "group": "wordnet", "word": "breadth", "input": "a teacher must have a breadth of knowledge of the subject", "gold": "the capacity to understand a broad range of topics", "route": "the capacity to understand a broad range of topics"}
+{"id": 439, "group": "wordnet", "word": "yoke", "input": "pulled by a yoke of oxen", "gold": "a pair of draft animals joined by a yoke", "route": "a pair of draft animals joined by a yoke"}
+{"id": 440, "group": "wordnet", "word": "floor", "input": "the whole floor complained about the lack of heat", "gold": "the occupants of a floor", "route": "the occupants of a floor"}
+{"id": 441, "group": "wordnet", "word": "perennial", "input": "the common buttercup is a popular perennial plant", "gold": "lasting three seasons or more", "route": "lasting three seasons or more"}
+{"id": 442, "group": "wordnet", "word": "territory", "input": "his questions covered a lot of territory", "gold": "an area of knowledge or interest", "route": "an area of knowledge or interest"}
+{"id": 443, "group": "wordnet", "word": "blocked", "input": "the repaving results in many blocked streets", "gold": "closed to traffic", "route": "closed to traffic"}
+{"id": 444, "group": "wordnet", "word": "equivocal", "input": "the polling had a complex and equivocal (or ambiguous) message for potential female candidates", "gold": "open to two or more interpretations; or of uncertain nature or significance; or (often) intended to mislead", "route": "open to two or more interpretations; or of uncertain nature or significance; or (often) intended to mislead"}
+{"id": 445, "group": "wordnet", "word": "variable", "input": "the weather is one variable to be considered", "gold": "something that is likely to vary; something that is subject to variation", "route": "something that is likely to vary; something that is subject to variation"}
+{"id": 446, "group": "wordnet", "word": "triumph", "input": "the agreement was a triumph for common sense", "gold": "a successful ending of a struggle or contest", "route": "a successful ending of a struggle or contest"}
+{"id": 447, "group": "wordnet", "word": "unique", "input": "certain types of problems have unique solutions", "gold": "the single one of its kind", "route": "the single one of its kind"}
+{"id": 448, "group": "wordnet", "word": "indecision", "input": "his indecision was only momentary but the opportunity was lost", "gold": "doubt concerning two or more possible alternatives or courses of action", "route": "doubt concerning two or more possible alternatives or courses of action"}
+{"id": 449, "group": "wordnet", "word": "ominous", "input": "a dead and ominous silence prevailed", "gold": "presaging ill fortune", "route": "presaging ill fortune"}
+{"id": 450, "group": "wordnet", "word": "threefold", "input": "our rent increased threefold in the past five years", "gold": "by a factor of three", "route": "by a factor of three"}
+{"id": 451, "group": "wordnet", "word": "expedition", "input": "an expedition was sent to explore Mars", "gold": "an organized group of people undertaking a journey for a particular purpose", "route": "an organized group of people undertaking a journey for a particular purpose"}
+{"id": 452, "group": "wordnet", "word": "discipline", "input": "in what discipline is his doctorate?", "gold": "a branch of knowledge", "route": "a branch of knowledge"}
+{"id": 453, "group": "wordnet", "word": "develop", "input": "We must develop more potential customers", "gold": "generate gradually", "route": "generate gradually"}
+{"id": 454, "group": "wordnet", "word": "place", "input": "a political system with no place for the less prominent groups", "gold": "an abstract mental location", "route": "an abstract mental location"}
+{"id": 455, "group": "wordnet", "word": "contingent", "input": "the results of confession were not contingent, they were certain\"- George Eliot", "gold": "uncertain because of uncontrollable circumstances", "route": "uncertain because of uncontrollable circumstances"}
+{"id": 456, "group": "wordnet", "word": "texture", "input": "breadfruit has the same texture as bread", "gold": "the physical composition of something (especially with respect to the size and shape of the small constituents of a substance)", "route": "the physical composition of something (especially with respect to the size and shape of the small constituents of a substance)"}
+{"id": 457, "group": "wordnet", "word": "dine", "input": "We often dine with friends in this restaurant", "gold": "have supper; eat dinner", "route": "have supper; eat dinner"}
+{"id": 458, "group": "wordnet", "word": "congener", "input": "the American shopkeeper differs from his European congener", "gold": "a whole (a thing or person) of the same kind or category as another", "route": "a whole (a thing or person) of the same kind or category as another"}
+{"id": 459, "group": "wordnet", "word": "alternate", "input": "the cleaning lady comes on alternate Wednesdays", "gold": "every second one of a series", "route": "every second one of a series"}
+{"id": 460, "group": "wordnet", "word": "lone", "input": "the lone skier on the mountain", "gold": "lacking companions or companionship", "route": "lacking companions or companionship"}
+{"id": 461, "group": "wordnet", "word": "sincere", "input": "felt sincere regret that they were leaving", "gold": "open and genuine; not deceitful", "route": "open and genuine; not deceitful"}
+{"id": 462, "group": "wordnet", "word": "spew", "input": "The editors of the paper spew out hostile articles about the Presidential candidate", "gold": "eject or send out in large quantities, also metaphorical", "route": "eject or send out in large quantities, also metaphorical"}
+{"id": 463, "group": "wordnet", "word": "sharing", "input": "the sharing of electrons creates molecules", "gold": "having in common", "route": "having in common"}
+{"id": 464, "group": "wordnet", "word": "pursuit", "input": "the culprit started to run and the cop took off in pursuit", "gold": "the act of pursuing in an effort to overtake or capture", "route": "the act of pursuing in an effort to overtake or capture"}
+{"id": 465, "group": "wordnet", "word": "unbuttoned", "input": "this unbuttoned and disrespectful age\"- Curtis Bok", "gold": "not under constraint in action or expression", "route": "not under constraint in action or expression"}
+{"id": 466, "group": "wordnet", "word": "inhibition", "input": "the inhibition of the heart by the vagus nerve", "gold": "(physiology) the process whereby nerves can retard or prevent the functioning of an organ or part", "route": "(physiology) the process whereby nerves can retard or prevent the functioning of an organ or part"}
+{"id": 467, "group": "wordnet", "word": "character", "input": "requests for character references are all too often answered evasively", "gold": "a formal recommendation by a former employer to a potential future employer describing the person's qualifications and dependability", "route": "a formal recommendation by a former employer to a potential future employer describing the person's qualifications and dependability"}
+{"id": 468, "group": "wordnet", "word": "equally", "input": "deal equally with rich and poor", "gold": "in equal amounts or shares; in a balanced or impartial way", "route": "in equal amounts or shares; in a balanced or impartial way"}
+{"id": 469, "group": "wordnet", "word": "dowdy", "input": "a clean and sunny but completely dowdy room", "gold": "lacking in smartness or taste", "route": "lacking in smartness or taste"}
+{"id": 470, "group": "wordnet", "word": "lead", "input": "This remark lead to further arguments among the guests", "gold": "tend to or result in", "route": "tend to or result in"}
+{"id": 471, "group": "wordnet", "word": "narrowness", "input": "the problem with achievement tests is the narrowness they impose on students", "gold": "a restriction of range or scope", "route": "a restriction of range or scope"}
+{"id": 472, "group": "wordnet", "word": "tolerant", "input": "the plant is tolerant of saltwater", "gold": "able to tolerate environmental conditions or physiological stress", "route": "able to tolerate environmental conditions or physiological stress"}
+{"id": 473, "group": "wordnet", "word": "rearward", "input": "his outfit marched to the rearward of the tank divisions", "gold": "direction toward the rear", "route": "direction toward the rear"}
+{"id": 474, "group": "wordnet", "word": "feisty", "input": "the champion is faced with a feisty challenger", "gold": "showing courage", "route": "showing courage"}
+{"id": 475, "group": "wordnet", "word": "scene", "input": "the religious scene in England has changed in the last century", "gold": "a situation treated as an observable object", "route": "a situation treated as an observable object"}
+{"id": 476, "group": "wordnet", "word": "corrupting", "input": "corrupt judges and their corrupting influence", "gold": "harmful to the mind or morals", "route": "harmful to the mind or morals"}
+{"id": 477, "group": "wordnet", "word": "sight", "input": "he was a familiar sight on the television", "gold": "anything that is seen", "route": "anything that is seen"}
+{"id": 478, "group": "wordnet", "word": "protection", "input": "they were huddled together for protection", "gold": "the condition of being protected", "route": "the condition of being protected"}
+{"id": 479, "group": "wordnet", "word": "capability", "input": "he worked to the limits of his capability", "gold": "the quality of being capable -- physically or intellectually or legally", "route": "the quality of being capable -- physically or intellectually or legally"}
+{"id": 480, "group": "wordnet", "word": "trail", "input": "the trail led straight to the perpetrator", "gold": "evidence pointing to a possible solution", "route": "evidence pointing to a possible solution"}
+{"id": 481, "group": "wordnet", "word": "opening", "input": "there is an opening in the sales department", "gold": "opportunity especially for employment or promotion", "route": "opportunity especially for employment or promotion"}
+{"id": 482, "group": "wordnet", "word": "pound", "input": "unlicensed dogs will be taken to the pound", "gold": "a public enclosure for stray or unlicensed dogs", "route": "a public enclosure for stray or unlicensed dogs"}
+{"id": 483, "group": "wordnet", "word": "lift", "input": "he gave me a lift home", "gold": "a ride in a car", "route": "a ride in a car"}
+{"id": 484, "group": "wordnet", "word": "gasp", "input": "she gave a gasp and fainted", "gold": "a short labored intake of breath with the mouth open", "route": "a short labored intake of breath with the mouth open"}
+{"id": 485, "group": "wordnet", "word": "view", "input": "they look the same in outward view", "gold": "outward appearance", "route": "outward appearance"}
+{"id": 486, "group": "wordnet", "word": "ceremony", "input": "the ceremony of smelling the cork and tasting the wine", "gold": "any activity that is performed in an especially solemn elaborate or formal way", "route": "any activity that is performed in an especially solemn elaborate or formal way"}
+{"id": 487, "group": "wordnet", "word": "geometric", "input": "a buffalo hide painted with red and black geometric designs", "gold": "characterized by simple geometric forms in design and decoration", "route": "characterized by simple geometric forms in design and decoration"}
+{"id": 488, "group": "wordnet", "word": "presence", "input": "he felt the presence of an evil force", "gold": "the impression that something is present", "route": "the impression that something is present"}
+{"id": 489, "group": "wordnet", "word": "preserve", "input": "medicine is no longer a male preserve", "gold": "a domain that seems to be specially reserved for someone", "route": "a domain that seems to be specially reserved for someone"}
+{"id": 490, "group": "wordnet", "word": "motivation", "input": "we did not understand his motivation", "gold": "the psychological feature that arouses an organism to action toward a desired goal; the reason for the action; that which gives purpose and direction to behavior", "route": "the psychological feature that arouses an organism to action toward a desired goal; the reason for the action; that which gives purpose and direction to behavior"}
+{"id": 491, "group": "wordnet", "word": "haggle", "input": "Let's not haggle over a few dollars", "gold": "wrangle (over a price, terms of an agreement, etc.)", "route": "wrangle (over a price, terms of an agreement, etc.)"}
+{"id": 492, "group": "wordnet", "word": "truly", "input": "we are truly sorry for the inconvenience", "gold": "with sincerity; without pretense", "route": "with sincerity; without pretense"}
+{"id": 493, "group": "wordnet", "word": "restive", "input": "the government has done nothing to ease restrictions and manufacturers are growing restive", "gold": "impatient especially under restriction or delay", "route": "impatient especially under restriction or delay"}
+{"id": 494, "group": "wordnet", "word": "feel", "input": "the girls hated it when he tried to sneak a feel", "gold": "manual stimulation of the genital area for sexual pleasure", "route": "manual stimulation of the genital area for sexual pleasure"}
+{"id": 495, "group": "wordnet", "word": "teaser", "input": "a teaser is used to disentangle the fibers", "gold": "a device for teasing wool", "route": "a device for teasing wool"}
+{"id": 496, "group": "wordnet", "word": "book", "input": "I am reading a good book on economics", "gold": "a written work or composition that has been published (printed on pages bound together)", "route": "a written work or composition that has been published (printed on pages bound together)"}
+{"id": 497, "group": "wordnet", "word": "authorship", "input": "the authorship of the theory is disputed", "gold": "the act of initiating a new idea or theory or writing", "route": "the act of initiating a new idea or theory or writing"}
+{"id": 498, "group": "wordnet", "word": "coffee", "input": "he ordered a cup of coffee", "gold": "a beverage consisting of an infusion of ground coffee beans", "route": "a beverage consisting of an infusion of ground coffee beans"}
+{"id": 499, "group": "wordnet", "word": "beaten", "input": "did not stray from the beaten path", "gold": "much trodden and worn smooth or bare", "route": "much trodden and worn smooth or bare"}
+{"id": 500, "group": "wordnet", "word": "shifting", "input": "he drifted into the shifting crowd", "gold": "changing position or direction", "route": "changing position or direction"}

@@ -12,6 +12,8 @@ constexpr int context_size = 2048;
 constexpr int batch_size = 64;
 constexpr int output_limit = 128;
 std::once_flag backend_initialized;
+// OfflineModel serializes generation and release. Only weights are shared.
+std::unique_ptr<llama_model, decltype(&llama_model_free)> model(nullptr, llama_model_free);
 
 std::string from_bytes(JNIEnv * env, jbyteArray bytes) {
     std::string result(env->GetArrayLength(bytes), '\0');
@@ -40,9 +42,7 @@ std::string generate(
     std::call_once(backend_initialized, [] { llama_backend_init(); });
     llama_model_params model_params = llama_model_default_params();
     model_params.n_gpu_layers = 0;
-    std::unique_ptr<llama_model, decltype(&llama_model_free)> model(
-        llama_model_load_from_file(path.c_str(), model_params), llama_model_free
-    );
+    if (!model) model.reset(llama_model_load_from_file(path.c_str(), model_params));
     if (!model || cancelled()) return {};
 
     const char * chat_template = llama_model_chat_template(model.get(), nullptr);
@@ -125,6 +125,11 @@ std::string generate(
     }
     return response;
 }
+}
+
+extern "C" JNIEXPORT void JNICALL
+Java_com_askquill_app_ai_NativeInference_release(JNIEnv *, jobject) {
+    model.reset();
 }
 
 extern "C" JNIEXPORT jbyteArray JNICALL

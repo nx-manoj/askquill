@@ -37,7 +37,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.askquill.app.ai.OfflineModel
 import com.askquill.app.data.WordEntry
+import com.askquill.app.data.LookupHistory
 import com.askquill.app.data.WordNetDictionary
+import com.askquill.app.ui.components.FavouriteButton
 import com.askquill.app.ui.components.OfflineModelCard
 import com.askquill.app.ui.dictionaryResult
 import com.askquill.app.ui.components.SearchPillBar
@@ -57,6 +59,8 @@ fun DictionaryScreen(
     onAskQuill: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val context = LocalContext.current
+    val history = remember(context) { LookupHistory.get(context) }
     var pageStarts by remember { mutableStateOf(listOf<String?>(null)) }
     val browsing = searchQuery.isBlank()
     val page = if (browsing) {
@@ -118,11 +122,14 @@ fun DictionaryScreen(
             }
         }
 
-        items(visibleEntries, key = { it.word }) { entry ->
+        items(visibleEntries, key = { it.word }, contentType = { "dictionaryEntry" }) { entry ->
             Surface(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .clickable { onOpenWord(entry) },
+                    .clickable {
+                        history.record(entry.word)
+                        onOpenWord(entry)
+                    },
                 shape = RoundedCornerShape(22.dp),
                 color = Color.White,
                 shadowElevation = 3.dp
@@ -135,7 +142,8 @@ fun DictionaryScreen(
                     ) {
                         Text(
                             text = entry.word,
-                            style = MaterialTheme.typography.titleLarge
+                            style = MaterialTheme.typography.titleLarge,
+                            modifier = Modifier.weight(1f)
                         )
                         Surface(
                             shape = RoundedCornerShape(10.dp),
@@ -150,6 +158,7 @@ fun DictionaryScreen(
                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
                             )
                         }
+                        FavouriteButton(entry.word)
                     }
                     if (entry.ipa.isNotBlank()) {
                         Spacer(modifier = Modifier.height(2.dp))

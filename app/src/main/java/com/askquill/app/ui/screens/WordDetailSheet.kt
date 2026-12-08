@@ -1,15 +1,19 @@
 package com.askquill.app.ui.screens
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
@@ -19,10 +23,13 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.key
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.askquill.app.data.WordEntry
+import com.askquill.app.ui.components.PronounceableWord
 import com.askquill.app.ui.theme.QuillCoralSoft
 import com.askquill.app.ui.theme.QuillIndigoSoft
 import com.askquill.app.ui.theme.QuillIndigoStart
@@ -50,65 +57,69 @@ fun WordDetailSheet(
         containerColor = Color.White,
         shape = RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp)
     ) {
-        val scroll = key(word) { rememberScrollState() }
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .verticalScroll(scroll)
-                .padding(horizontal = 22.dp)
-                .navigationBarsPadding()
-                .padding(bottom = 24.dp),
+        val scroll = key(word) { rememberLazyListState() }
+        val groups = remember(entries) { entries.groupBy { it.partOfSpeech } }
+        LazyColumn(
+            modifier = Modifier.fillMaxWidth().navigationBarsPadding(),
+            state = scroll,
+            contentPadding = PaddingValues(start = 22.dp, end = 22.dp, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Text(
-                    text = entries.firstOrNull()?.word ?: word,
-                    style = MaterialTheme.typography.displaySmall
-                )
-                if (pronunciation != null) {
-                    Text(
-                        text = pronunciation,
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = QuillInkSecondary
+            item(key = "title") {
+                Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    PronounceableWord(
+                        word = entries.firstOrNull()?.word ?: word,
+                        titleStyle = MaterialTheme.typography.displaySmall,
+                        available = entries.isNotEmpty()
                     )
+                    if (pronunciation != null) {
+                        Text(pronunciation, style = MaterialTheme.typography.bodyMedium, color = QuillInkSecondary)
+                    }
                 }
             }
 
-            if (entries.isEmpty()) {
-                Text(
-                    text = when {
-                        definitions == null -> "Loading definitions…"
-                        definitions.isFailure -> "The offline dictionary could not be opened."
-                        else -> "No dictionary entry for “$word”."
-                    },
-                    color = QuillInkSecondary
-                )
-            } else {
-                TextButton(onClick = {
-                    onDismiss()
-                    onExplain()
-                }) { Text("Explain in context") }
+            item(key = "context") {
+                if (entries.isEmpty()) {
+                    Text(
+                        text = when {
+                            definitions == null -> "Loading definitions…"
+                            definitions.isFailure -> "The offline dictionary could not be opened."
+                            else -> "No dictionary entry for “$word”."
+                        },
+                        color = QuillInkSecondary
+                    )
+                } else {
+                    TextButton(onClick = {
+                        onDismiss()
+                        onExplain()
+                    }) { Text("Explain in context") }
+                }
             }
 
-            entries.groupBy { it.partOfSpeech }.forEach { (part, senses) ->
-                Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            groups.forEach { (part, senses) ->
+                item(key = "part-$part") {
                     Text(
                         text = part.replaceFirstChar { it.titlecase() },
                         style = MaterialTheme.typography.titleMedium,
                         color = QuillIndigoStart
                     )
-                    senses.forEachIndexed { index, entry ->
-                        DictionarySense(
-                            entry = entry,
-                            number = (index + 1).takeIf { senses.size > 1 },
-                            onOpenSynonym = onOpenSynonym
-                        )
-                    }
+                }
+                itemsIndexed(
+                    senses,
+                    key = { index, _ -> "$part-$index" },
+                    contentType = { _, sense -> (if (sense.example.isBlank()) 0 else 1) +
+                        (if (sense.synonyms.isEmpty()) 0 else 2) }
+                ) { index, entry ->
+                    DictionarySense(
+                        entry = entry,
+                        number = (index + 1).takeIf { senses.size > 1 },
+                        onOpenSynonym = onOpenSynonym
+                    )
                 }
             }
 
             val note = entries.firstOrNull { it.aiInsight.isNotBlank() }
-            if (note != null) {
+            if (note != null) item(key = "usage") {
                 Surface(
                     color = QuillIndigoSoft.copy(alpha = 0.65f),
                     shape = RoundedCornerShape(20.dp)
@@ -134,7 +145,7 @@ fun WordDetailSheet(
                 }
             }
 
-            if (entries.isNotEmpty()) {
+            if (entries.isNotEmpty()) item(key = "compare") {
                 TextButton(onClick = {
                     onDismiss()
                     onCompare("")
@@ -142,7 +153,7 @@ fun WordDetailSheet(
             }
 
             val origin = entries.firstOrNull { it.etymology.isNotBlank() }?.etymology
-            if (origin != null) {
+            if (origin != null) item(key = "origin") {
                 Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Text("Etymology", style = MaterialTheme.typography.labelLarge)
                     Text(origin, style = MaterialTheme.typography.bodyMedium, color = QuillInkSecondary)
@@ -165,13 +176,13 @@ private fun DictionarySense(
             style = MaterialTheme.typography.bodyLarge
         )
         if (entry.example.isNotBlank()) {
-            Surface(
-                modifier = Modifier.fillMaxWidth(),
-                color = QuillQuoteBg,
-                shape = RoundedCornerShape(16.dp)
-            ) {
-                Text(entry.example, modifier = Modifier.padding(14.dp), style = QuoteTextStyle)
-            }
+            Text(
+                entry.example,
+                modifier = Modifier.fillMaxWidth()
+                    .background(QuillQuoteBg, RoundedCornerShape(16.dp))
+                    .padding(14.dp),
+                style = QuoteTextStyle
+            )
         }
         if (entry.synonyms.isNotEmpty()) {
             Text(
@@ -181,17 +192,14 @@ private fun DictionarySense(
             )
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 entry.synonyms.forEach { synonym ->
-                    Surface(
-                        onClick = { onOpenSynonym(synonym) },
-                        color = QuillCoralSoft,
-                        shape = RoundedCornerShape(16.dp)
-                    ) {
-                        Text(
-                            text = synonym,
-                            style = MaterialTheme.typography.bodySmall,
-                            modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp)
-                        )
-                    }
+                    Text(
+                        text = synonym,
+                        style = MaterialTheme.typography.bodySmall,
+                        modifier = Modifier.clip(RoundedCornerShape(16.dp))
+                            .background(QuillCoralSoft)
+                            .clickable { onOpenSynonym(synonym) }
+                            .padding(horizontal = 12.dp, vertical = 8.dp)
+                    )
                 }
             }
         }

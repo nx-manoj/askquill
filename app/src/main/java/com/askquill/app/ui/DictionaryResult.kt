@@ -6,12 +6,18 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.produceState
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 import java.io.IOException
 
 @Composable
-internal fun <T> dictionaryResult(requestKey: Any?, load: () -> T): Result<T>? = key(requestKey) {
+internal fun <T> dictionaryResult(
+    requestKey: Any?,
+    debounceMillis: Long = 0,
+    load: () -> T
+): Result<T>? = key(requestKey) {
     val result by produceState<Result<T>?>(initialValue = null) {
+        if (debounceMillis > 0) delay(debounceMillis)
         value = withContext(Dispatchers.IO) {
             try {
                 Result.success(load())

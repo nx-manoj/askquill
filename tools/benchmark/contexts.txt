@@ -1,0 +1,25 @@
+bank|1 The bank approved my mortgage.|0 We sat on the muddy bank of the river.
+bat|0 A bat flew out of the cave at dusk.|4 She swung the baseball bat at the ball.
+bark|0 The old oak had rough bark.|3 The dog's bark woke the baby.
+seal|8 A seal swam under the ice.|7 The rubber seal prevents water from leaking.
+spring|0 Flowers bloom in spring after winter.|1 The mattress has a broken metal spring.
+crane|3 The crane lifted a steel beam.|4 A crane spread its wings in the marsh.
+mouse|0 A mouse ate the cheese in the pantry.|3 Click the mouse to open the file.
+light|1 Switch off the bedroom light.|13 The driver stopped at the red light.
+ring|7 She wore a diamond ring on her finger.|6 The boxers entered the ring.
+match|0 He struck a match to light a candle.|1 We won the tennis match.
+rock|0 I threw a small rock into the pond.|5 The band plays loud rock music.
+watch|0 My wrist watch says noon.|1 The sailor began his four-hour watch at midnight.
+plane|0 The plane landed at the airport.|4 The carpenter pushed a hand plane across the wood.
+key|0 This key unlocks the front door.|14 Press the space key on the keyboard.
+wave|0 A huge wave crashed on the beach.|4 She greeted us with a friendly wave.
+file|0 Save the computer file to disk.|3 He used a steel file to smooth the edge.
+fan|0 The ceiling fan cooled the room.|1 She is a devoted fan of the singer.
+trunk|0 The tree trunk was covered in moss.|4 The elephant lifted water with its trunk.
+jam|0 I spread strawberry jam on toast.|1 Losing my passport put me in a jam.
+scale|5 Play a major scale on the piano.|6 The scale showed my weight in pounds.
+club|1 I joined the local chess club.|4 The golfer chose a club for the next shot.
+nail|0 She painted the nail on her thumb.|1 Hammer a nail into the wall.
+date|0 Write today's date on the form.|7 I removed the pit from a sweet date.
+letter|0 He mailed a letter to his aunt.|1 Z is the last letter in the alphabet.
+glass|0 The window is made of glass.|1 Fill the empty glass with water.

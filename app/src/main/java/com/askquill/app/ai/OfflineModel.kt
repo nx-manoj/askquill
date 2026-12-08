@@ -13,6 +13,7 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
@@ -42,6 +43,7 @@ class OfflineModel private constructor(private val context: Context) {
     private val partial = File(directory, "${model.name}.part")
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
     private val modelLock = Mutex()
+    private var idleRelease: Job? = null
     private var transfer: Job? = null
     private val mutableStatus = MutableStateFlow<ModelStatus>(
         when {
@@ -86,7 +88,12 @@ class OfflineModel private constructor(private val context: Context) {
         if (transfer?.isActive == true || mutableStatus.value != ModelStatus.Installed) return
         scope.launch {
             modelLock.withLock {
-                val removed = withContext(Dispatchers.IO) { model.delete() || !model.exists() }
+                val removed = withContext(Dispatchers.IO) {
+                    idleRelease?.cancel()
+                    if (idleRelease != null) NativeInference.release()
+                    idleRelease = null
+                    model.delete() || !model.exists()
+                }
                 if (removed) mutableStatus.value = missing()
             }
         }
@@ -100,15 +107,28 @@ class OfflineModel private constructor(private val context: Context) {
                 context.getSystemService(ActivityManager::class.java).getMemoryInfo(memory)
                 if (memory.lowMemory) throw IOException("Free some device memory and try again.")
                 try {
-                    NativeInference.generate(
-                        model.absolutePath.encodeToByteArray(),
-                        system.encodeToByteArray(),
-                        request.encodeToByteArray(),
-                        grammar.encodeToByteArray(),
-                        Runtime.getRuntime().availableProcessors().coerceIn(1, 4),
-                        Thread.currentThread()
-                    )?.decodeToString()?.trim()?.takeIf(String::isNotEmpty)
-                        ?: throw IOException("Quill couldn't finish the answer. Try a shorter sentence or try again.")
+                    val inference = NativeInference
+                    idleRelease?.cancel()
+                    try {
+                        inference.generate(
+                            model.absolutePath.encodeToByteArray(),
+                            system.encodeToByteArray(),
+                            request.encodeToByteArray(),
+                            grammar.encodeToByteArray(),
+                            Runtime.getRuntime().availableProcessors().coerceIn(1, 4),
+                            Thread.currentThread()
+                        )?.decodeToString()?.trim()?.takeIf(String::isNotEmpty)
+                            ?: throw IOException("Quill couldn't finish the answer. Try a shorter sentence or try again.")
+                    } finally {
+                        idleRelease = scope.launch(Dispatchers.IO) {
+                            delay(60_000)
+                            modelLock.withLock {
+                                currentCoroutineContext().ensureActive()
+                                NativeInference.release()
+                                idleRelease = null
+                            }
+                        }
+                    }
                 } catch (error: LinkageError) {
                     throw IOException("Offline AI isn't available on this device.", error)
                 }
@@ -232,6 +252,8 @@ internal object NativeInference {
     init {
         System.loadLibrary("askquill_inference")
     }
+
+    external fun release()
 
     external fun generate(
         path: ByteArray,

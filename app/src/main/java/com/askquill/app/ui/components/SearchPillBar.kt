@@ -1,10 +1,5 @@
 package com.askquill.app.ui.components
 
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.expandVertically
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
-import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -41,6 +36,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -48,6 +44,7 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.askquill.app.data.WordEntry
+import com.askquill.app.data.LookupHistory
 import com.askquill.app.ui.theme.QuillDivider
 import com.askquill.app.ui.theme.QuillIndigoStart
 import com.askquill.app.ui.theme.QuillInk
@@ -66,6 +63,8 @@ fun SearchPillBar(
 ) {
     val suggestions = lookup?.getOrNull().orEmpty()
     val focusManager = LocalFocusManager.current
+    val context = LocalContext.current
+    val history = remember(context) { LookupHistory.get(context) }
     val matchingEntry = suggestions.firstOrNull().takeIf { query.isNotBlank() }
     var submitWhenReady by remember(query) { mutableStateOf(false) }
 
@@ -75,6 +74,7 @@ fun SearchPillBar(
     }
     fun submitSearch() {
         if (query.isBlank()) return
+        history.record(query)
         if (lookup == null) submitWhenReady = true else openMatch()
     }
     LaunchedEffect(submitWhenReady, lookup) {
@@ -165,11 +165,7 @@ fun SearchPillBar(
             }
         }
 
-        AnimatedVisibility(
-            visible = showSuggestions && query.isNotBlank() && suggestions.isNotEmpty(),
-            enter = fadeIn() + expandVertically(),
-            exit = fadeOut() + shrinkVertically()
-        ) {
+        if (showSuggestions && query.isNotBlank() && suggestions.isNotEmpty()) {
             Surface(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -179,12 +175,14 @@ fun SearchPillBar(
                 shadowElevation = 10.dp
             ) {
                 Column(modifier = Modifier.padding(vertical = 6.dp)) {
-                    suggestions.take(4).forEachIndexed { index, entry ->
+                    val shown = suggestions.take(4)
+                    shown.forEachIndexed { index, entry ->
                         Row(
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .clickable {
                                     focusManager.clearFocus()
+                                    history.record(entry.word)
                                     onSelectWord(entry)
                                 }
                                 .padding(horizontal = 18.dp, vertical = 12.dp),
@@ -220,8 +218,9 @@ fun SearchPillBar(
                                     color = QuillInkMuted
                                 )
                             }
+                            FavouriteButton(entry.word)
                         }
-                        if (index < suggestions.take(4).lastIndex) {
+                        if (index < shown.lastIndex) {
                             HorizontalDivider(
                                 modifier = Modifier.padding(horizontal = 18.dp),
                                 color = QuillDivider

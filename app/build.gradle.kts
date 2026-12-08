@@ -6,6 +6,12 @@ plugins {
 
 android {
     namespace = "com.askquill.app"
+    if (providers.gradleProperty("quillBenchmark").orNull == "true") {
+        sourceSets.getByName("debug") {
+            java.srcDir("../tools/benchmark/runner")
+            manifest.srcFile("../tools/benchmark/AndroidManifest.xml")
+        }
+    }
     compileSdk = 35
     ndkVersion = "28.2.13676358"
 

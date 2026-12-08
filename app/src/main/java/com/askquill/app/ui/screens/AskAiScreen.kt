@@ -76,7 +76,7 @@ fun AskAiScreen(
         word = draft.word
         mode = draft.mode
         otherWord = draft.otherWord
-        sentence = ""
+        sentence = draft.sentence.take(480)
         answer = null
         errorMessage = null
         onConsumeDraft()
@@ -218,16 +218,32 @@ fun AskAiScreen(
                         modifier = Modifier.fillMaxWidth().padding(18.dp),
                         verticalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
-                        Text("Quill’s explanation", style = MaterialTheme.typography.titleMedium)
+                        Text(
+                            if (result.showsPossibleMeanings) "Possible meanings" else "Quill’s explanation",
+                            style = MaterialTheme.typography.titleMedium
+                        )
                         Text(result.explanation, style = MaterialTheme.typography.bodyLarge)
                         result.sources.forEach { entry ->
                             Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                                Text(
-                                    "${entry.word} · ${entry.partOfSpeech}",
-                                    style = MaterialTheme.typography.labelLarge,
-                                    color = QuillInkSecondary
-                                )
-                                Text(entry.definition)
+                                if (result.showsPossibleMeanings ||
+                                    (mode == AiMode.Context && !result.explanation.contains(entry.definition.trimEnd('.')))
+                                ) {
+                                    Text(
+                                        "${entry.word} · ${entry.partOfSpeech}",
+                                        style = MaterialTheme.typography.labelLarge,
+                                        color = QuillInkSecondary
+                                    )
+                                    Text(entry.definition)
+                                }
+                                if (!result.showsPossibleMeanings) {
+                                    TextButton(onClick = { onOpenWord(entry.word) }) {
+                                        Text("Open ${entry.word} in Dictionary")
+                                    }
+                                }
+                            }
+                        }
+                        if (result.showsPossibleMeanings) {
+                            result.sources.firstOrNull()?.let { entry ->
                                 TextButton(onClick = { onOpenWord(entry.word) }) {
                                     Text("Open ${entry.word} in Dictionary")
                                 }

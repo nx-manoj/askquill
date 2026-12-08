@@ -4,6 +4,7 @@ import android.content.Context
 import android.database.Cursor
 import android.database.sqlite.SQLiteDatabase
 import android.util.AtomicFile
+import android.util.LruCache
 import java.io.File
 import java.util.Locale
 
@@ -13,7 +14,7 @@ class WordNetDictionary private constructor(context: Context) {
         if (!file.baseFile.isFile) {
             val output = file.startWrite()
             try {
-                context.assets.open(DATABASE_ASSET).use { input -> input.copyTo(output) }
+                context.assets.open(DATABASE_ASSET).use { input -> input.copyTo(output, 128 * 1024) }
                 file.finishWrite(output)
             } catch (error: Exception) {
                 file.failWrite(output)
@@ -28,17 +29,57 @@ class WordNetDictionary private constructor(context: Context) {
     }
 
     private val featured = SampleDictionary.entries.associateBy { normalize(it.word) }
+    // The bundled database is immutable. Keep only recent results in this process.
+    private val searches = LruCache<String, List<WordEntry>>(32)
+    private val definitionsCache = LruCache<String, List<WordEntry>>(64)
+
+    internal fun prepare() {
+        db
+    }
 
     fun search(query: String): List<WordEntry> {
         val term = normalize(query)
         if (term.isEmpty()) return emptyList()
 
+        searches.get(term)?.let { return it }
+        val rows = previews(
+            "WHERE t.term >= ? AND t.term < ? ORDER BY t.term LIMIT $PAGE_SIZE",
+            arrayOf(term, term + "\uffff")
+        )
+        // The ordered range already includes the exact match, if present.
+        val matches = matchingForms(term, rows.firstOrNull()?.takeIf { normalize(it.word) == term })
+        val prefixes = rows + featured.filterKeys { it.startsWith(term) }.values
+        prefixes.map { normalize(it.word) to it }.sortedBy { it.first }.forEach { (key, entry) ->
+            matches.putIfAbsent(key, entry)
+        }
+        return matches.values.take(PAGE_SIZE).also { searches.put(term, it) }
+    }
+
+    fun definitionsForLookup(word: String): List<WordEntry> {
+        val term = normalize(word)
+        if (term.isEmpty()) return emptyList()
+        return matchingForms(term).values.flatMap { definitions(it.word) }
+    }
+
+    internal fun popupDefinitions(word: String): List<WordEntry> {
+        val term = normalize(word)
+        if (term.isEmpty()) return emptyList()
+        val exact = definitionsCache.get(term) ?: loadDefinitions(term, limit = 3)
+        val preview = exact.distinctBy { it.partOfSpeech to it.definition }.take(3)
+        if (preview.size == 3) return preview
+        return definitionsForLookup(word).distinctBy { it.partOfSpeech to it.definition }.take(3)
+    }
+
+    private fun matchingForms(
+        term: String,
+        exact: WordEntry? = previews("WHERE t.term = ?", arrayOf(term)).firstOrNull()
+    ): LinkedHashMap<String, WordEntry> {
         val matches = linkedMapOf<String, WordEntry>()
         fun add(entry: WordEntry) {
             matches.putIfAbsent(normalize(entry.word), entry)
         }
 
-        previews("WHERE t.term = ?", arrayOf(term)).forEach(::add)
+        exact?.let(::add)
         featured[term]?.let(::add)
         previews(
             "JOIN exceptions e ON e.term = t.term WHERE e.form = ? ORDER BY t.term",
@@ -61,16 +102,15 @@ class WordNetDictionary private constructor(context: Context) {
             }
         }
 
-        val prefixes = previews(
-            "WHERE t.term >= ? AND t.term < ? ORDER BY t.term LIMIT $PAGE_SIZE",
-            arrayOf(term, term + "\uffff")
-        ) + featured.filterKeys { it.startsWith(term) }.values
-        prefixes.sortedBy { normalize(it.word) }.forEach(::add)
-        return matches.values.take(PAGE_SIZE)
+        return matches
     }
 
     fun definitions(word: String): List<WordEntry> {
         val term = normalize(word)
+        return definitionsCache.get(term) ?: loadDefinitions(term).also { definitionsCache.put(term, it) }
+    }
+
+    private fun loadDefinitions(term: String, limit: Int = -1): List<WordEntry> {
         val curated = featured[term]
         val senses = db.rawQuery(
             """
@@ -80,8 +120,9 @@ class WordNetDictionary private constructor(context: Context) {
             JOIN senses s ON s.id = ts.sense_id
             WHERE ts.term = ?
             ORDER BY ts.ordinal
+            LIMIT ?
             """.trimIndent(),
-            arrayOf(term)
+            arrayOf(term, limit.toString())
         ).use { cursor ->
             buildList {
                 while (cursor.moveToNext()) {

@@ -24,9 +24,9 @@ private val QuillColorScheme = lightColorScheme(
 )
 
 @Composable
-fun AskQuillTheme(content: @Composable () -> Unit) {
+fun AskQuillTheme(styleSystemBars: Boolean = true, content: @Composable () -> Unit) {
     val view = LocalView.current
-    if (!view.isInEditMode) {
+    if (styleSystemBars && !view.isInEditMode) {
         SideEffect {
             val window = (view.context as Activity).window
             window.statusBarColor = QuillBg.toArgb()
